@@ -31,6 +31,7 @@ window.ENTRIES = [
     posted: "2026-11-27",
     title: "念想",
     time: "23:25",
+    galleryLayout: "grid",
     body:
       "这一年来用过的 AI 应用，前前后后有好几个。豆包、Claude、ChatGPT、Gemini，还有电脑上装的。每换一个，我都习惯把事情分门别类，建好一个一个对话框：财经的、工作的、杂事的，排得整整齐齐。\n\n" +
       "可是每个列表里，总有一两个跟她有关的，留到了今天。\n\n" +

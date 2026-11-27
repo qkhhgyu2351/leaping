@@ -277,6 +277,11 @@ var IMG_DIMS = {
   "assets/img/20261003-dream-1.jpg": [709, 1242],
   "assets/img/20261003-dream-2.jpg": [982, 1189],
   "assets/img/20261009-济南记忆-聊天截图.jpg": [1950, 1442],
+  "assets/img/20261127-chatgpt-ping.jpg": [939, 2047],
+  "assets/img/20261127-claude-li-paper.jpg": [939, 2047],
+  "assets/img/20261127-doubao-hello-lp.jpg": [939, 2047],
+  "assets/img/20261127-m2-heolp.jpg": [939, 2047],
+  "assets/img/20261127-notebook-ping-paper.jpg": [939, 2047],
   "assets/img/SCR-20260803-taoe.jpg": [952, 918],
   "assets/img/SCR-20260803-tapy.jpg": [982, 750],
   "assets/img/SCR-20260803-tcfk.jpg": [890, 840],
@@ -339,26 +344,32 @@ function photoNode(src, alt, onDimReady) {
 
 /* 多图记录：第一张交代事情，后面的截图作为回应依次展开。 */
 
-function galleryNode(items) {
-  var gallery = el('div', 'photo-gallery');
+function galleryNode(items, opts) {
+  opts = opts || {};
+  var isGrid = opts.layout === 'grid';
+  var gallery = el('div', 'photo-gallery' + (isGrid ? ' photo-gallery--grid' : ''));
   var figs = [];
   var needsDynamicBalance = false;
   (items || []).forEach(function (raw, index) {
     var item = typeof raw === 'string' ? { src: raw } : (raw || {});
     if (!item.src) return;
     if (!(typeof IMG_DIMS !== 'undefined' && IMG_DIMS && IMG_DIMS[item.src])) needsDynamicBalance = true;
-    var figure = el('figure', 'photo-gallery__item' + (index === 0 ? ' is-lead' : ''));
+    var figure = el('figure', 'photo-gallery__item' + (!isGrid && index === 0 ? ' is-lead' : ''));
     var link = el('a', 'photo-gallery__link');
     link.href = item.src; link.target = '_blank'; link.rel = 'noopener';
     link.setAttribute('aria-label', (item.alt || item.caption || '查看图片') + '（打开原图）');
     link.appendChild(photoNode(item.src, item.alt || item.caption || '', function () {
-      if (needsDynamicBalance && subFigs.length > 1) balanceCols();
+      if (!isGrid && needsDynamicBalance && subFigs.length > 1) balanceCols();
     }));
     figure.appendChild(link);
     if (item.caption) figure.appendChild(el('figcaption', 'photo-caption', item.caption));
     figs.push(figure);
   });
   if (!figs.length) return gallery;
+  if (isGrid) {
+    figs.forEach(function (fig) { gallery.appendChild(fig); });
+    return gallery;
+  }
   if (items.length === 2 && figs.length === 2 &&
       figs[0].querySelector('img').getAttribute('src').indexOf('20261003-dream-') !== -1) {
     gallery.classList.add('photo-gallery--dream');
@@ -432,7 +443,7 @@ function entryNode(it, feed) {
     if (ic) w.appendChild(el('div', 'photo-caption', ic));
   }
   if (it.images && it.images.length) {
-        w.appendChild(galleryNode(it.images));
+        w.appendChild(galleryNode(it.images, { layout: it.galleryLayout }));
         if (it.galleryCaption) w.appendChild(el('div', 'photo-caption', it.galleryCaption));
       }
 
@@ -673,7 +684,7 @@ function renderEntry() {
         if (ic) box.appendChild(el('div', 'photo-caption', ic));
       }
       if (it.images && it.images.length) {
-        box.appendChild(galleryNode(it.images));
+        box.appendChild(galleryNode(it.images, { layout: it.galleryLayout }));
         if (it.galleryCaption) box.appendChild(el('div', 'photo-caption', it.galleryCaption));
       }
       if (it.sign) box.appendChild(el('div', 'sign', it.sign));

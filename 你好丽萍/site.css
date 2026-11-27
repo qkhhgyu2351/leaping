@@ -857,6 +857,18 @@ img { max-width: 100%; }
   text-align: center;
 }
 
+/* 等比网格画廊（如多张同尺寸手机长截图：上三下二居中排布，避免首图撑满整行） */
+.photo-gallery--grid {
+  justify-content: center;
+  gap: 16px;
+}
+.photo-gallery--grid .photo-gallery__item {
+  flex: 0 0 calc((100% - 32px) / 3);
+}
+.photo-gallery--grid .photo-gallery__link {
+  border: 1px solid rgba(158, 107, 82, 0.14);
+}
+
 .entry > *:last-child {
   margin-bottom: 34px;
 }
@@ -1735,6 +1747,23 @@ body.pg-archive .page-head::before {
   .entry > *:last-child { margin-bottom: 34px; }
   .entry .photo { max-width: 86%; margin-left: auto; margin-right: auto; }
   .photo-gallery { gap: 16px; }
+  .entry .photo-gallery--grid,
+  .article .photo-gallery--grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+  .entry .photo-gallery--grid .photo-gallery__item,
+  .article .photo-gallery--grid .photo-gallery__item {
+    flex: 0 0 calc((100% - 12px) / 2);
+  }
+  .entry .photo-gallery--grid .photo,
+  .article .photo-gallery--grid .photo {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+  }
   .photo-gallery__item.is-lead { flex-basis: 100%; }
   .photo-col { flex-basis: 100%; }
   .entry.has-bg::before {
