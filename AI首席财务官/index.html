@@ -1,21 +1,26 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-page-node-id="svEdPcMkQSD9sU7NIRqzJv"><head data-page-node-id="FPy1hXJV19nuLV8eHioob4">
-  <meta charset="utf-8" data-page-node-id="3PpQspsfsZ16Cm5zM1iimS">
-  <meta name="viewport" content="width=device-width, initial-scale=1" data-page-node-id="7N4Jphnlbir2vOLFrELNIm">
-  <meta name="description" content="面向年营收3000万至5亿成长型企业决策人。何斌·独立CFO实战财务外脑，把混乱的合规账，理成能上董事会拍板的经营决策底稿。" data-page-node-id="cp82DItn4MWf1niVJVdpzm">
+<html lang="zh-CN"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="面向年营收3000万至5亿成长型企业决策人。何斌·独立CFO实战财务外脑，把混乱的合规账，理成能上董事会拍板的经营决策底稿。">
   <title>AI 首席财务官｜帮企业看清问题、算清账</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" data-page-node-id="Z4xkqgcKz3IbKPTg1Y228a">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" data-page-node-id="tBo9L2U2BM0ZUSi7jYtwhF">
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&amp;family=Noto+Sans+SC:wght@400;500;600;700&amp;family=Noto+Serif+SC:wght@600;700&amp;display=swap" rel="stylesheet" data-page-node-id="RuyOfAZ623yL3uXxIE0DxL">
-  <link rel="icon" type="image/png" href="assets/brand/favicon.png" data-page-node-id="KfmD5GfWlnZUwmXa39Nv6H">
-  <style data-page-node-id="ioxgiv5Sz0wFVqW37QcENB">
+  <meta name="theme-color" content="#F8FAFC">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="AI 首席财务官｜帮企业看清问题、算清账">
+  <meta property="og:description" content="面向年营收 3,000 万至 5 亿成长型企业决策人。何斌 · 独立 CFO 实战财务外脑，把混乱的合规账，理成能上董事会拍板的经营决策底稿。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&amp;family=Noto+Sans+SC:wght@400;500;600;700&amp;family=Noto+Serif+SC:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/brand/favicon.png">
+  <style>
     :root {
       --bg-page:        #F8FAFC;
       --bg-surface:     #FFFFFF;
       --ink:            #0B1728;   /* 普鲁士深黑蓝 */
       --ink-body:       #334155;   /* 正文墨色 */
       --ink-muted:      #64748B;   /* 辅助说明灰 */
-      --teal:           #00876C;   /* 核心钛青绿 */
+      --teal:           #007A61;   /* 核心钛青绿 */
       --teal-light:     #E6F5F2;
       --teal-glow:      rgba(0, 135, 108, 0.22);
       --border:         #E2E8F0;
@@ -425,6 +430,8 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
+      min-height: 32px;
+      padding: 4px 0;
     }
     .constraint-note {
       margin-top: 28px;
@@ -492,6 +499,10 @@
       border-radius: 4px;
       background: #E2E8F0;
       outline: none;
+    }
+    .calc-slider:focus-visible {
+      outline: 2px solid var(--teal);
+      outline-offset: 5px;
     }
     .calc-slider::-webkit-slider-thumb {
       -webkit-appearance: none;
@@ -948,7 +959,7 @@
       letter-spacing: 0.08em;
       margin-bottom: 8px;
     }
-    .tier-box h4 {
+    .tier-box h3 {
       font-family: var(--serif);
       font-size: 20px;
       color: var(--ink);
@@ -1016,7 +1027,7 @@
       padding: 24px 26px;
       box-shadow: var(--shadow-sm);
     }
-    .faq-item h4 {
+    .faq-item h3 {
       font-family: var(--serif);
       font-size: 17px;
       color: var(--ink);
@@ -1099,7 +1110,7 @@
       border-radius: 50%;
       background: var(--teal);
     }
-    .contact-box h4 {
+    .contact-box h3 {
       font-family: var(--serif);
       font-size: 18px;
       color: var(--ink);
@@ -1191,7 +1202,7 @@
       /* 顶栏链接：手机只显示"何斌" */
       .principal-link .pl-role { display: none; }
       .principal-link .arrow { display: none; }
-      .principal-link { font-size: 13px; padding: 6px 12px; }
+      .principal-link { font-size: 13px; padding: 10px 14px; }
       /* 主理人/案例区图片自适应 */
       img { max-width: 100%; height: auto; }
     }
@@ -1200,345 +1211,341 @@
       .sec-title { font-size: 20px; }
     }
   </style>
-<style id="__dm_no_drag_style__" data-page-node-id="xfPDqKd93kBBLXmAJz04cD">* { -webkit-user-drag: none !important; }</style><style id="__dm_bindable_badge_style__" data-page-node-id="qr9HYtFO5X15T2s1hKRuBG">[data-sp-bindable="database"]{outline:1px dashed #0088ff;outline-offset:2px;border-radius:4px;}[data-sp-bindable="database"] *{pointer-events:none !important;transition:none !important;animation:none !important;}[data-sp-bindable="database"]{transition:none !important;animation:none !important;}</style></head>
-<body data-page-node-id="5HOb9NMhKbtBK2hWPyON1p" style="">
+</head>
+<body>
 
   <!-- 顶部阅读进度条 -->
-  <div class="scroll-progress" id="scrollProgress" data-page-node-id="rbqnVzzPHYdURjQfEAwzIH" style="width: 100%;"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
 
   <!-- 1. 顶部白透固定导航条 -->
-  <header class="cfo-top" data-page-node-id="xUUsNSl1r8YBcO6cqAJ5nt">
-    <div class="brand-group" data-page-node-id="pLboPqPOTUBW7ZryHMuYtA">
-      <img class="brand-symbol" src="assets/brand/aicfo-symbol.png" alt="AI 首席财务官标志" data-page-node-id="xP1twHfEq1kVyOi3UZwvDt">
-      <div class="brand-text" data-page-node-id="5qqqshq0Uf0O4xsW64tceX">
-        <strong data-page-node-id="zEuAZDt6GxQ6BrCr7U3T0c"><span class="brand-ai" data-page-node-id="0lb1RXUyaU3wOZKsCf8Bfz">AI</span><span class="brand-name" data-page-node-id="v1nvCUaVgwNNOZhx2vZImY">首席财务官</span></strong>
-        <span class="brand-sub" data-page-node-id="OKIUiTXnkePoKsai1pSqd0">帮企业看清问题、算清账</span>
+  <header class="cfo-top">
+    <div class="brand-group">
+      <img class="brand-symbol" src="assets/brand/aicfo-symbol.png" alt="AI 首席财务官标志">
+      <div class="brand-text">
+        <strong><span class="brand-ai">AI</span><span class="brand-name">首席财务官</span></strong>
+        <span class="brand-sub">帮企业看清问题、算清账</span>
       </div>
     </div>
-    <div class="brand-promise" data-page-node-id="ik08q9zGYDNenBJTyPNb1T">
-      <span aria-hidden="true" data-page-node-id="PDQYyhcZ281JHv6rwVDEJM">—</span><span data-page-node-id="pf9Zmv7rtCI41X58B8MQga">助力成长型企业做好</span><span class="bp-accent" data-page-node-id="CzCj1oc9xawrcL4I9CgHBA">经营决策与资本规划</span><span aria-hidden="true" data-page-node-id="mBnL3tgdrO2AGekUOMC4DK">—</span>
+    <div class="brand-promise">
+      <span aria-hidden="true">—</span><span>助力成长型企业做好</span><span class="bp-accent">经营决策与资本规划</span><span aria-hidden="true">—</span>
     </div>
-    <div class="top-actions" data-page-node-id="G3ooM2OgAkZPOj8JqwlLyB">
-      <a href="#principal" class="principal-link" data-page-node-id="Usb3YnSb5Q0hBZhRshIYPS">
-        <span class="pulse-dot" data-page-node-id="JJofnY803p75UFO5H9TchH"></span>
-        <span data-page-node-id="UsN5ghLHPbtFJcQr9LQWMK"><span class="pl-role" data-page-node-id="Rxxus9uUGCXN2PMXrD8wnr">独立 CFO · </span>何斌</span>
-        <span class="arrow" data-page-node-id="qHeMAus1Av0qRksnTsNWjm">↗</span>
+    <div class="top-actions">
+      <a href="#principal" class="principal-link">
+        <span class="pulse-dot"></span>
+        <span><span class="pl-role">独立 CFO · </span>何斌</span>
+        <span class="arrow">↗</span>
       </a>
     </div>
   </header>
 
-  <main data-page-node-id="yTXM4LRB4PRdlPSOqhsKuT">
+  <main>
     <!-- === 屏 1：首屏承诺 === -->
-    <section class="hero-wrap" data-page-node-id="lDZtDtxB4XE69i4X4JW0CV">
-      <div class="container" data-page-node-id="255erb0Tr9Aq0XPx3ICxnU">
-        <h1 class="hero-title" data-page-node-id="PFt5oZBSGObtB4y9c3Ro85"><span data-page-node-id="vl8kdDBrY5n8ZqyknJ287G">当增长不再</span><br class="br-m" data-page-node-id="sEFRyicg766oRC6TTplrwI"><span data-page-node-id="8Oee8rJ5nsmtKXvJfnnKih">掩盖所有问题</span></h1>
-        <p class="hero-hook" data-page-node-id="d2cB0B3trGm5JFFjPYA0fj">
-          <span class="nh" data-page-node-id="OAEOuCBqJklmucK0GmpW1p">跑得快时，很多糊涂账也不耽误赚钱；</span><br class="br-m" data-page-node-id="4rNyWvLzubox4YGDR0mjjC"><span class="hl" data-page-node-id="nbfhOqOx5OTzH7yOmJlBPB">一旦慢下来，才发现账面即使在盈利，现金却见底了。</span>
+    <section class="hero-wrap">
+      <div class="container">
+        <h1 class="hero-title"><span>当增长不再</span><br class="br-m"><span>掩盖所有问题</span></h1>
+        <p class="hero-hook">
+          <span class="nh">跑得快时，很多糊涂账也不耽误赚钱；</span><br class="br-m"><span class="hl">一旦慢下来，才发现账面即使在盈利，现金却见底了。</span>
         </p>
         <p class="hero-desc" style="max-width:720px;margin:0 auto 36px;font-size:16px;line-height:1.9;">
           <span style="display:block;color:var(--ink);font-weight:700;font-size:17px;margin-bottom:6px;">何斌 · 坐在你同一张桌旁的独立 CFO</span>
           专为年营收 3,000 万至 5 亿企业决策人，穿透混乱的财务表象，算清真实家底与生死底牌。
         </p>
-        <div class="hero-actions" data-page-node-id="KAAgG13ZUhdHbS7qu1rcoC">
-          <a href="#diagnosis" class="btn-main" data-page-node-id="SQsJt96VCFaF5x6lwWvHbG">
-            <span data-page-node-id="Hn19PtLE6k813qUBBrlsqZ">看你公司卡在哪一关</span>
+        <div class="hero-actions">
+          <a href="#diagnosis" class="btn-main">
+            <span>看你公司卡在哪一关</span>
           </a>
-          <a href="#consult" class="btn-secondary" data-page-node-id="zx5VwHsJdiflSv8xQupjmV">
-            <span data-page-node-id="RY8bb5VKxaayVOu6s3XiQS">预约 30 分钟闭门初诊</span>
+          <a href="#consult" class="btn-secondary">
+            <span>预约 30 分钟闭门初诊</span>
           </a>
         </div>
       </div>
     </section>
     <!-- === 屏 2：企业 4 大卡点分诊台 === -->
-    <section class="section-pad" id="diagnosis" data-page-node-id="86cmY3KMhd79LomSJKRgJw">
-      <div class="container" data-page-node-id="MMmCz9Fjv7r2gpWNHsPYT9">
-        <div class="sec-head" data-page-node-id="w671j7pnCHO9wU0Gg8I8fX">
+    <section class="section-pad" id="diagnosis">
+      <div class="container">
+        <div class="sec-head">
           
-          <h2 class="sec-title" data-page-node-id="eCLGH8WZe4q2cTnPO8gNfR"><span data-page-node-id="ncIsIRwrtDwMogkDBKxK3M">企业现在卡在哪？</span><br class="br-m" data-page-node-id="I5KP6RMFUkmoj7r2E6wNLy"><span data-page-node-id="HZSJOGEFcm3lrlOefE0GRi">对号入座 4 类典型卡点</span></h2>
-          <p class="sec-desc" data-page-node-id="TP48LCWUTwnBWCm2AovihB"><span data-page-node-id="P6dQ3CKzdi7sKPZ5pETOEX">大多数公司的账是为税务局做的（合规账），不是为老板做的（决策账）。</span><br class="br-m" data-page-node-id="0XWhZSL0XOE1ZK37shAS3x"><span data-page-node-id="Z4Ewf1WbkXBxhSRRkTV0tD">不是财务不努力，是账的结构从一开始就不支持你做决定。</span></p>
+          <h2 class="sec-title"><span>企业现在卡在哪？</span><br class="br-m"><span>对号入座 4 类典型卡点</span></h2>
+          <p class="sec-desc"><span>大多数公司的账是为税务局做的（合规账），不是为老板做的（决策账）。</span><br class="br-m"><span>不是财务不努力，是账的结构从一开始就不支持你做决定。</span></p>
         </div>
-        <div class="diag-grid" data-page-node-id="E1lBgk6NU4gJUlQbeSYgYl">
-          <article class="diag-card" data-page-node-id="SOnJCskxfFT6PRq2mz9L83">
-            <div class="diag-tag-row" data-page-node-id="5ExDse957ya777luFkRnxp">
+        <div class="diag-grid">
+          <article class="diag-card">
+            <div class="diag-tag-row">
               
-              <span class="diag-flag" data-page-node-id="E3tGaAkcdsIBdmq2pcaaam">资金卡点</span>
+              <span class="diag-flag">资金卡点</span>
             </div>
-            <h3 data-page-node-id="Mluji4ywvLUs7SQSr52zrz">有订单、有收入，每个月账上却总是没钱</h3>
-            <p data-page-node-id="0rBkSeicv3raSLw74Y0yC5">业务看着很忙、利润表也是正的，但现金全被客户长账期、银承贴现和仓库存货占住了。钱在纸面上打转，就是流不回自己账上。</p>
-            <div class="diag-benchmark" data-page-node-id="L2PY1LMLoc6ogJ4FHmNxoU">一手实测参照：14 家车企供应链账期穿透（最长 337 天）</div>
-            <a href="tools/cashflow-simulator.html" target="_blank" class="diag-action-link" data-page-node-id="qOvJQtYENh7x5CUOOLj3S7">打开 12 个月动态现金流模拟器 →</a>
+            <h3>有订单、有收入，每个月账上却总是没钱</h3>
+            <p>业务看着很忙、利润表也是正的，但现金全被客户长账期、银承贴现和仓库存货占住了。钱在纸面上打转，就是流不回自己账上。</p>
+            <div class="diag-benchmark">一手实测参照：14 家车企供应链账期穿透（最长 337 天）</div>
+            <a href="tools/cashflow-simulator.html" target="_blank" class="diag-action-link" rel="noopener">打开 12 个月动态现金流模拟器 →</a>
           </article>
 
-          <article class="diag-card" data-page-node-id="9QNFcXoH8aquyPpqcVGMHa">
-            <div class="diag-tag-row" data-page-node-id="WXo8tHQ3gPG9hDhYJMM7gc">
+          <article class="diag-card">
+            <div class="diag-tag-row">
               
-              <span class="diag-flag" data-page-node-id="XqLE3wNXPLvZ0vw3LdqW9A">口径卡点</span>
+              <span class="diag-flag">口径卡点</span>
             </div>
-            <h3 data-page-node-id="oEeD8cspnadk5BYRKGI1LZ">销售、生产、财务各说各话，三本账对不上</h3>
-            <p data-page-node-id="IbjTBTr9lSzurjb4zU85q1">销售说订单爆满，生产说成本涨了，财务说利润还行。多主体、内外账口径打架，老板想算清“哪单真赚钱、账上哪笔钱真能动”却没人答得上来。</p>
-            <div class="diag-benchmark" data-page-node-id="A6VzgBKIKF7JUU4oC38CDh">一手实战参照：某制造企业两套主体三套账并账与 8,226 万库存盘活</div>
-            <a href="tools/企业财务AI体检（定版）.html" class="diag-action-link" data-page-node-id="RgxHxwnRxEsuARLO8rB4Vk">进入 3 分钟企业卡点快速自测 →</a>
+            <h3>销售、生产、财务各说各话，三本账对不上</h3>
+            <p>销售说订单爆满，生产说成本涨了，财务说利润还行。多主体、内外账口径打架，老板想算清“哪单真赚钱、账上哪笔钱真能动”却没人答得上来。</p>
+            <div class="diag-benchmark">一手实战参照：某制造企业两套主体三套账并账与 8,226 万库存盘活</div>
+            <a href="tools/企业财务AI体检（定版）.html" class="diag-action-link">进入 3 分钟企业卡点快速自测 →</a>
           </article>
 
-          <article class="diag-card" data-page-node-id="eDyZM9rbuV9wytGqt5gj7C">
-            <div class="diag-tag-row" data-page-node-id="zQezwa73zdZh1mOsDtbMmY">
+          <article class="diag-card">
+            <div class="diag-tag-row">
               
-              <span class="diag-flag" data-page-node-id="xwcX396SOO05vAuVMrrXWj">涉税红线</span>
+              <span class="diag-flag">涉税红线</span>
             </div>
-            <h3 data-page-node-id="h9S1H2ztuZ6mBMNzDouQYl">业务跑快了，多壳公司、公私混同与旧账怕踩雷</h3>
-            <p data-page-node-id="jD5TQt9NvM8Nu7BCkH7QHv">早年野蛮生长留下的几十家关联空壳、股东借款、无票暂估成本与核定征收个独，在金税四期与新《公司法》穿透下，面临突发补税与连带追责隐患。</p>
-            <div class="diag-benchmark" data-page-node-id="DakykGGQN2RqIui4JYvKUS">一手实战参照：某实业集团 32 家壳公司拆雷 &amp; 陌陌补税 5.48 亿案</div>
-            <a href="posts/20260725挚文集团(陌陌)补税5.479亿案详解.html" target="_blank" rel="noopener" class="diag-action-link" data-page-node-id="MXOeP7wCQm7IZSJjJWkyQe">查看涉税穿透拆解与防范自查表 →</a>
+            <h3>业务跑快了，多壳公司、公私混同与旧账怕踩雷</h3>
+            <p>早年野蛮生长留下的几十家关联空壳、股东借款、无票暂估成本与核定征收个独，在金税四期与新《公司法》穿透下，面临突发补税与连带追责隐患。</p>
+            <div class="diag-benchmark">一手实战参照：某实业集团 32 家壳公司拆雷 &amp; 陌陌补税 5.48 亿案</div>
+            <a href="posts/20260725挚文集团(陌陌)补税5.479亿案详解.html" target="_blank" rel="noopener" class="diag-action-link">查看涉税穿透拆解与防范自查表 →</a>
           </article>
 
-          <article class="diag-card" data-page-node-id="u6Bd28zL5OnGUMgs1CG6oz">
-            <div class="diag-tag-row" data-page-node-id="zC8FQjBBLhLskSaiVca8JX">
+          <article class="diag-card">
+            <div class="diag-tag-row">
               
-              <span class="diag-flag" data-page-node-id="Dw3LmwGNavTeo7lFLBSCzM">资本隐患</span>
+              <span class="diag-flag">资本隐患</span>
             </div>
-            <h3 data-page-node-id="uSPq8OJ4vEdcobR3uwfvam">想接大单扩产或签融资对赌，算不清底线怕失控</h3>
-            <p data-page-node-id="g3ieVQhtdsVLyG8CIZcEI9">面对大客户垫资大单、银行授信展期或投资人严苛的回购对赌条款，缺乏并购级测算底稿，既怕错失扩张良机，更怕触发现金断流或丢掉控制权。</p>
-            <div class="diag-benchmark" data-page-node-id="ojSeDE97SupLRjjOICJ4uE">一手实战参照：主导某电气集团 2,000 万股权融资 &amp; 追觅 499 倍杠杆拆解</div>
-            <a href="tools/上市自测问卷_交互版.html" target="_blank" rel="noopener" class="diag-action-link" data-page-node-id="l0OYgF13VmNiGgOCfmwdmx">自测股权安全与资本承压底线 →</a>
+            <h3>想接大单扩产或签融资对赌，算不清底线怕失控</h3>
+            <p>面对大客户垫资大单、银行授信展期或投资人严苛的回购对赌条款，缺乏并购级测算底稿，既怕错失扩张良机，更怕触发现金断流或丢掉控制权。</p>
+            <div class="diag-benchmark">一手实战参照：主导某电气集团 2,000 万股权融资 &amp; 追觅 499 倍杠杆拆解</div>
+            <a href="tools/上市自测问卷_交互版.html" target="_blank" rel="noopener" class="diag-action-link">自测股权安全与资本承压底线 →</a>
           </article>
         </div>
 
         <!-- Dan Cumberland 木桶短板定律总结 -->
-        <div class="constraint-note" data-page-node-id="p2glxexQyLc8lGgUAAeI6Q">
-          <strong data-page-node-id="sA2kRVp9X82jYkzCtqH15r">木桶短板法则：</strong>一家企业的安全与增长速度，取决于它最卡的那块短板。我们从不同时塞给你 6 项泛泛的改革，只帮你找出<strong data-page-node-id="gNmic4CiZUN2fvYODeujVL">眼下最要命的那 1 件事</strong>，先把它打通。
+        <div class="constraint-note">
+          <strong>木桶短板法则：</strong>一家企业的安全与增长速度，取决于它最卡的那块短板。我们从不同时塞给你 6 项泛泛的改革，只帮你找出<strong>眼下最要命的那 1 件事</strong>，先把它打通。
         </div>
       </div>
     </section>
     <!-- === 新增模块：Dan Cumberland 式互动「账期与资金锁死计算器」 === -->
-    <section class="section-pad" id="calculator" data-page-node-id="naHFBb5VUPTyN8OZswSfv4">
-      <div class="container" data-page-node-id="MG0h6z9BBB9hAkM87P2wku">
-        <div class="sec-head" data-page-node-id="WOEAgW2S2gcyLWCUMu0NHr">
+    <section class="section-pad" id="calculator">
+      <div class="container">
+        <div class="sec-head">
           
-          <h2 class="sec-title" data-page-node-id="1LXyLmKiNbMEaHp7Anqyyi">如果不解决，账期错配每年正抽走你多少现金？</h2>
-          <p class="sec-desc" data-page-node-id="7zTM1xjIQpy9MEEvQM8wOG">很多成长型企业不是死于亏损，而是死于“赚了利润、没了现金”。拉动下方滑块，算算你的真实资金沉淀。</p>
+          <h2 class="sec-title">如果不解决，账期错配每年正抽走你多少现金？</h2>
+          <p class="sec-desc">很多成长型企业不是死于亏损，而是死于“赚了利润、没了现金”。拉动下方滑块，算算你的真实资金沉淀。</p>
         </div>
 
-        <div class="calc-card" data-page-node-id="fgY6TsVGNuusLPl7o9NATc">
-          <div class="calc-left" data-page-node-id="XEiZtW8lODDE8c4L5mWNKH">
-            <h3 data-page-node-id="L4NCPgRiQpULMUidvqk4VD">输入你公司的大致体征</h3>
-            <p data-page-node-id="lzCz8YFOPCS0HEzlztrHz3">无需精确到分，用管理层直觉估算即可看清量级：</p>
+        <div class="calc-card">
+          <div class="calc-left">
+            <h3>输入你公司的大致体征</h3>
+            <p>无需精确到分，用管理层直觉估算即可看清量级：</p>
 
-            <div class="slider-group" data-page-node-id="4mXAJH8gEgkTtoUDHjMJj9">
-              <div class="slider-label-row" data-page-node-id="DkqD8CVtddzjjkxunJFcFi">
-                <label for="revSlider" data-page-node-id="tzc4LzTOyMPo9DGsjYVeoX">企业年营收规模</label>
-                <span class="slider-val" id="revVal" data-page-node-id="TpBNgIcbdARvDSMjE0RJHI">8,000 万</span>
+            <div class="slider-group">
+              <div class="slider-label-row">
+                <label for="revSlider">企业年营收规模</label>
+                <span class="slider-val" id="revVal">8,000 万</span>
               </div>
-              <input type="range" id="revSlider" class="calc-slider" min="1000" max="50000" step="500" value="8000" data-page-node-id="o0d1NFukusCzFIuP7iolHt">
-              <span class="slider-hint" data-page-node-id="oxintzOJ9HObtSlqf6HZLS">范围：1,000 万 — 5 亿元</span>
+              <input type="range" id="revSlider" class="calc-slider" min="1000" max="50000" step="500" value="8000">
+              <span class="slider-hint">范围：1,000 万 — 5 亿元</span>
             </div>
 
-            <div class="slider-group" data-page-node-id="wnCqVltV38KkZt9HIWZu9R">
-              <div class="slider-label-row" data-page-node-id="X3VtcZNIGs6osZn8ePIjvT">
-                <label for="dsoSlider" data-page-node-id="QM25TwRM7iDAK9FrH41qtT">客户实际平均回款账期 (含票据到期)</label>
-                <span class="slider-val" id="dsoVal" data-page-node-id="4kpsSNmt8xDBPoDjEy3B5V">135 天</span>
+            <div class="slider-group">
+              <div class="slider-label-row">
+                <label for="dsoSlider">客户实际平均回款账期 (含票据到期)</label>
+                <span class="slider-val" id="dsoVal">135 天</span>
               </div>
-              <input type="range" id="dsoSlider" class="calc-slider" min="30" max="240" step="5" value="135" data-page-node-id="hkrFTUcdVldSYQV7h01asa">
-              <span class="slider-hint" data-page-node-id="xS1e4Bu0pqE1yuGdkDbrz7">含交货验收拖延 + 银承/商承贴现周期</span>
+              <input type="range" id="dsoSlider" class="calc-slider" min="30" max="240" step="5" value="135">
+              <span class="slider-hint">含交货验收拖延 + 银承/商承贴现周期</span>
             </div>
 
-            <div class="slider-group" data-page-node-id="1Rk3Ty4KDC85Vc29ru0aXZ">
-              <div class="slider-label-row" data-page-node-id="GSqrwxJXaVl6GSkCE3MGIV">
-                <label for="costSlider" data-page-node-id="5lN7q1R0Qu1b1XHFEwoHxD">综合资金成本 / 经营机会成本</label>
-                <span class="slider-val" id="costVal" data-page-node-id="SgmyhkBaEWzBATybNx09Yg">8.0%</span>
+            <div class="slider-group">
+              <div class="slider-label-row">
+                <label for="costSlider">综合资金成本 / 经营机会成本</label>
+                <span class="slider-val" id="costVal">8.0%</span>
               </div>
-              <input type="range" id="costSlider" class="calc-slider" min="4" max="15" step="0.5" value="8" data-page-node-id="mNi9XyU6cjKhQw6d8LcAEN">
-              <span class="slider-hint" data-page-node-id="CaU04FNSaSwsgVq9vnuHPF">综合信贷利息、供应链贴息与丧失的现金采购折扣</span>
+              <input type="range" id="costSlider" class="calc-slider" min="4" max="15" step="0.5" value="8">
+              <span class="slider-hint">综合信贷利息、供应链贴息与丧失的现金采购折扣</span>
             </div>
           </div>
 
-          <div class="calc-right" data-page-node-id="WMHNYM1KFSguK74TH8YdJn">
-            <span class="calc-res-badge" data-page-node-id="mKb4hhQ7Ldp7wiH7ObRtE4">CFO 实时测算底稿</span>
-            <p class="calc-res-title" data-page-node-id="9SMwbzCNYKRacP666iJ7fu">被客户常年白白锁死在外的流动资金：</p>
-            <div class="calc-big-num" id="lockedCash" data-page-node-id="yv7d4KfpifiwhcI5GWA7O3">¥ 2,959 万</div>
+          <div class="calc-right">
+            <span class="calc-res-badge">CFO 实时测算底稿</span>
+            <p class="calc-res-title">被客户常年白白锁死在外的流动资金：</p>
+            <div class="calc-big-num" id="lockedCash">¥ 2,959 万</div>
 
-            <div class="calc-sub-grid" data-page-node-id="iGgP5A0Dv63lElJb0Qh2yM">
-              <div class="calc-sub-item" data-page-node-id="O4GsNlu22KrudaQ2RVK07D">
-                <span data-page-node-id="Mwe8MKsZoMqQC0tlWbpNlO">每年隐形吞噬净利润</span>
-                <strong id="annualLoss" data-page-node-id="kGgJFNBNmBSkc2eF968PsV">¥ 236.7 万/年</strong>
+            <div class="calc-sub-grid">
+              <div class="calc-sub-item">
+                <span>每年隐形吞噬净利润</span>
+                <strong id="annualLoss">¥ 236.7 万/年</strong>
               </div>
-              <div class="calc-sub-item" data-page-node-id="nXvqiQSMlf51XszUtUnZMW">
-                <span data-page-node-id="smUyTYOo1fVutkFnu5zLwR">若账期缩短 30 天可释放现金</span>
-                <strong class="teal" id="freedCash" data-page-node-id="uHqZ6C7vAFuUEPQd2aiEWq">+ ¥ 658 万</strong>
+              <div class="calc-sub-item">
+                <span>若账期缩短 30 天可释放现金</span>
+                <strong class="teal" id="freedCash">+ ¥ 658 万</strong>
               </div>
             </div>
 
-            <p class="calc-gain-note" id="equivNote" data-page-node-id="lbnH1tEZbDIbsIL0cTlmvm">
-              按 8% 净利率折算，把账期缩短 30 天释放出的 <b data-page-node-id="27XjCKfaUr75SyQq3odDFu">658 万自由现金</b>，相当于业务团队在外拼命多跑了 <b data-page-node-id="YPyBeRdIpwIecboORktfOL">8,219 万</b> 的有效营业额。
+            <p class="calc-gain-note" id="equivNote">
+              按 8% 净利率折算，把账期缩短 30 天释放出的 <b>658 万自由现金</b>，相当于业务团队在外拼命多跑了 <b>8,219 万</b> 的有效营业额。
             </p>
-            <div class="calc-cta-group" data-page-node-id="M2VPdqGZEtvyG0X0abVZI0">
-              <a href="tools/企业财务AI体检（定版）.html" class="calc-cta" data-page-node-id="eHH29ZWWfJx1khGwEBRrdo">用 3 分钟体检，找出你现金流锁死的根源 →</a>
-              <a href="tools/cashflow-simulator.html" target="_blank" class="calc-cta-outline" data-page-node-id="fxJldKMFHADKIIVaF4LJZK">打开 12 个月完整版动态现金流模拟器 ↗</a>
+            <div class="calc-cta-group">
+              <a href="tools/企业财务AI体检（定版）.html" class="calc-cta">用 3 分钟体检，找出你现金流锁死的根源 →</a>
+              <a href="tools/cashflow-simulator.html" target="_blank" class="calc-cta-outline" rel="noopener">打开 12 个月完整版动态现金流模拟器 ↗</a>
             </div>
           </div>
         </div>
       </div>
     </section>
     <!-- === 屏 4：产品化交付货架 === -->
-    <section class="section-pad" id="tiers" data-page-node-id="CvLT2aMhDPREhiOaQfx5El">
-      <div class="container" data-page-node-id="Z2Af5GvnblGMEaweE7Ac3w">
-        <div class="sec-head" data-page-node-id="YYJ9c4pVAToehpGheCr1SK">
+    <section class="section-pad" id="tiers">
+      <div class="container">
+        <div class="sec-head">
           
-          <h2 class="sec-title" data-page-node-id="sRtATwpurxkiSqpnw1FYgb">怎么跟我合作？三级产品化交付货架</h2>
-          <p class="sec-desc" data-page-node-id="PjrSmBNdMMdE1wsELYRARJ">不卖“陪开会、做看板、写空泛报告”的传统顾问套路；每一档都把<strong data-page-node-id="wqqgFL9NNstyYRpsyE9T4V">给税务局看的合规账</strong>，翻译成<strong data-page-node-id="BCFpc9Ibd2wv9L1rIX3kab">老板拍板用的决策账</strong>，直接落到具体动作上。</p>
+          <h2 class="sec-title">怎么跟我合作？三级产品化交付货架</h2>
+          <p class="sec-desc">不卖“陪开会、做看板、写空泛报告”的传统顾问套路；每一档都把<strong>给税务局看的合规账</strong>，翻译成<strong>老板拍板用的决策账</strong>，直接落到具体动作上。</p>
         </div>
-        <div class="tier-grid" data-page-node-id="3qsOEw7LSgyD2Jq1fLEN0h">
-          <div class="tier-box" data-page-node-id="EEDsFFQXjUr7XjuujHxJGz">
-            <span class="tier-step" data-page-node-id="stEfozz4UOijNQXvlPPC3p">STEP ONE · 免费初诊 <span style="color:var(--teal);font-size:0.85em;" data-page-node-id="tkJdt3ln0au0RsBtKMmgEr">¥0</span></span>
-            <h4 data-page-node-id="F3kTcCSPiAdNdB2cebJBtM">3 分钟自测 / 30 分钟初诊</h4>
-            <p data-page-node-id="ZC9eJ6vvzZmOyUmWX1Y599">适合初次接触的企业决策人。支持先动手体验 AI 测评与动态模拟器，再由何斌电话对齐核心卡点。</p>
-            <div class="tier-deliverable" data-page-node-id="C32vuggW3qw521MVXIJrPR">
-              <strong data-page-node-id="F8gkp0ql9DxKbsMbIjmtX7">交付物与周期：</strong>
+        <div class="tier-grid">
+          <div class="tier-box">
+            <span class="tier-step">STEP ONE · 免费初诊 <span style="color:var(--teal);font-size:0.85em;">¥0</span></span>
+            <h3>3 分钟自测 / 30 分钟初诊</h3>
+            <p>适合初次接触的企业决策人。支持先动手体验 AI 测评与动态模拟器，再由何斌电话对齐核心卡点。</p>
+            <div class="tier-deliverable">
+              <strong>交付物与周期：</strong>
               包含：① 3 分钟在线自测报告（当场出结果）② 何斌 30 分钟电话：听清现状、指出最卡的 1 件事、给 1 个今天就能去查的动作（免费，不推销）。
             </div>
-            <a href="tools/企业财务AI体检（定版）.html" class="tier-btn btn-tier-dark" data-page-node-id="bvZuM5ayL2gLdrmqKCpuJw">开始 3 分钟在线体检 →</a>
-            <div style="margin-top:10px;text-align:center;" data-page-node-id="1J2TSHeyzm0JNIMqrD583B"><a href="tools/cashflow-simulator.html" target="_blank" style="font-size: 13px; color: var(--teal); text-decoration: underline;" data-page-node-id="diZq0mitbyy0F6BQ4pcPyQ">→ 未来 12 个月现金流模拟器​​</a></div>
+            <a href="tools/企业财务AI体检（定版）.html" class="tier-btn btn-tier-dark">开始 3 分钟在线体检 →</a>
+            <div style="margin-top:10px;text-align:center;"><a href="tools/cashflow-simulator.html" target="_blank" style="font-size: 13px; color: var(--teal); text-decoration: underline;" rel="noopener">→ 未来 12 个月现金流模拟器​​</a></div>
           </div>
 
-          <div class="tier-box is-popular" data-page-node-id="2rLuPs8AFRgI331i9lfs5C">
-            <span class="tier-popular-tag" data-page-node-id="oVGFQJY3A6vhzi1iHIr9eJ">高管首选</span>
-            <span class="tier-step" data-page-node-id="o9LNL3CdNqE7aBRtMeBSgn">STEP TWO · 专家底稿 <span style="color:var(--teal);font-size:0.85em;" data-page-node-id="actW7Yw8tHkIFXkIP6QSjF">¥X,XXX（可抵扣后续服务）</span></span>
-            <h4 data-page-node-id="AAEO7KSc65iXi1KRTmaatP">企业卡点 · 专项诊断备忘录</h4>
-            <p data-page-node-id="pEg5M3qFhP1ZY5DIFMnQ1P">针对接大单算账、现金流吃紧、三套账口径打架、涉税自查或融资对赌等正在卡住的一件事，出具能拍板的硬底稿。</p>
-            <div class="tier-deliverable" data-page-node-id="QRccCWKPLdk3y4XwBGtV0f">
-              <strong data-page-node-id="7OXy9ACDaFn5RE2v4BWtFM">交付物与周期（3~5 个工作日）：</strong>
+          <div class="tier-box is-popular">
+            <span class="tier-popular-tag">高管首选</span>
+            <span class="tier-step">STEP TWO · 专家底稿 <span style="color:var(--teal);font-size:0.85em;">¥X,XXX（可抵扣后续服务）</span></span>
+            <h3>企业卡点 · 专项诊断备忘录</h3>
+            <p>针对接大单算账、现金流吃紧、三套账口径打架、涉税自查或融资对赌等正在卡住的一件事，出具能拍板的硬底稿。</p>
+            <div class="tier-deliverable">
+              <strong>交付物与周期（3~5 个工作日）：</strong>
               《专项诊断备忘录》，直接绑定具体动作：① 算清哪单业务/哪个客户在真亏钱 ② 标出 15 天内必须收紧账期的客户与金额 ③ 未来 3~6 个月资金缺口预警与优先动作清单（3~5 项），直接带去开董事会。
             </div>
-            <a href="#consult" class="tier-btn btn-tier-teal" data-page-node-id="feL5Bywhdgho843QBTR1uy">预约专项诊断备忘录 →</a>
+            <a href="#consult" class="tier-btn btn-tier-teal">预约专项诊断备忘录 →</a>
           </div>
 
-          <div class="tier-box" data-page-node-id="ZZxQ3yMJHt97UBOGjKMiCi">
-            <span class="tier-step" data-page-node-id="YGlJu1JcSLNGDFG5QIkNWl">STEP THREE · 深度落地 <span style="color:var(--teal);font-size:0.85em;" data-page-node-id="aQLPWMyPqRSyMOqHEivUOP">¥XX,XXX起</span></span>
-            <h4 data-page-node-id="ziaxu3cnYSa0DdLmWQUjRR">闭门工作坊 / AI型CFO 陪跑</h4>
-            <p data-page-node-id="Uke7uUwZ373ukj2jjcq8rl">针对经备忘录筛选、确有深度重组或转型需求的企业，带着内部财务与业务团队把口径拉齐、把止血和融资动作落下去。</p>
-            <div class="tier-deliverable" data-page-node-id="Y8fii8ERVhYyw1D6UQsWVu">
-              <strong data-page-node-id="NZQdRRDlEIgiffPvuKUz1l">交付物与周期（按单次或季度准入）：</strong>
+          <div class="tier-box">
+            <span class="tier-step">STEP THREE · 深度落地 <span style="color:var(--teal);font-size:0.85em;">¥XX,XXX起</span></span>
+            <h3>闭门工作坊 / AI型CFO 陪跑</h3>
+            <p>针对经备忘录筛选、确有深度重组或转型需求的企业，带着内部财务与业务团队把口径拉齐、把止血和融资动作落下去。</p>
+            <div class="tier-deliverable">
+              <strong>交付物与周期（按单次或季度准入）：</strong>
               包含 STEP TWO 全部底稿，另加：① 未来 12 个月滚动现金流预测及假设模型 ② 销售/生产/财务三方经营指标口径统一清单 ③ 半天高管闭门工作坊，或季度 AI型CFO 经营与资本陪跑。
             </div>
-            <a href="#consult" class="tier-btn btn-tier-dark" data-page-node-id="npaBEWMr7TM8EVFBCUmH7h">预约闭门合作洽谈 →</a>
+            <a href="#consult" class="tier-btn btn-tier-dark">预约闭门合作洽谈 →</a>
           </div>
         </div>
 
         <!-- Second Mile CPA 式排除清单 -->
-        <div class="tier-exclusion-box" data-page-node-id="pVDEtEeAhCFn9Grl1ZxRM0">
-          <strong data-page-node-id="KnrV6VPouIuInaXJXiQ7ep" style="">【服务边界与排除清单 · “不做什么”】​</strong>
-          <div class="tier-exclusion-list" data-page-node-id="zOv9jp8GOcNhSelO3dXoLt">
-            <span data-page-node-id="Rbm2joNQW70PeFVk36JcGH">✕ 不做日常代理记账与基础凭证录入</span>
-            <span data-page-node-id="rXoZdxgh7kDEen3qBKLC4u">✕ 不做常规月度纳税申报与跑税局代办</span>
-            <span data-page-node-id="CUFOVwFIvA34Aj03Sg0rjB">✕ 不出具注册会计师法定审计报告</span>
-            <span data-page-node-id="2Hd66XYd2SvAakJRJtoj8P">✕ 不作二级市场荐股，不替企业做最终拍板</span>
+        <div class="tier-exclusion-box">
+          <strong>【服务边界与排除清单 · “不做什么”】​</strong>
+          <div class="tier-exclusion-list">
+            <span>✕ 不做日常代理记账与基础凭证录入</span>
+            <span>✕ 不做常规月度纳税申报与跑税局代办</span>
+            <span>✕ 不出具注册会计师法定审计报告</span>
+            <span>✕ 不作二级市场荐股，不替企业做最终拍板</span>
           </div>
         </div>
       </div>
     </section>
     <!-- === 主理人介绍（前置） === -->
-    <section class="section-pad" id="principal" data-page-node-id="ez0wVG9xWENPfoLm8uQRSV">
-      <div class="container" data-page-node-id="U1Mw3Eh0x0XDOLLkk5RfVy">
-        <div class="sec-head" data-page-node-id="atqkIXO1BfwD8BX0sk9nBw">
-          <span class="sec-badge" data-page-node-id="6EUQCBPTJYB1qbR3ZweFs5" style="white-space: pre-wrap;">AICFO网站主理人​​​</span>
-          <h2 class="sec-title" data-page-node-id="IslI4BSoxgiitLH2z2wqKx" style="">你的 AI型CFO与财务外脑 · 何斌​</h2>
+    <section class="section-pad" id="principal">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-badge" style="white-space: pre-wrap;">AICFO网站主理人​​​</span>
+          <h2 class="sec-title">你的 AI型CFO与财务外脑 · 何斌​</h2>
         </div>
-        <div style="max-width:800px;margin:0 auto;" data-page-node-id="t9yodKpM1c6tFeITFbjWRR">
-          <p style="font-size: 16px; line-height: 1.9; color: var(--ink-body); white-space: pre-wrap;" data-page-node-id="TokS0h4pGdPiSH0Ft5YExr">没有虚头八脑的评头论足，而是坐在你同一张桌旁、替你把关的 AI型CFO 与决策陪伴人。17 年财务、审计、投资与经营管理经历：从 500 强审计经理，到上市公司投资部负责人，再到中大型企业副总裁，主导过并购重组、IPO 筹划、股权融资等多个亿级项目。我不做泛泛的数字化口号，只用事实底稿、责任边界与可验证的下一步，帮企业决策人看清问题、找准经营卡点，助力成长型企业做好经营决策与资本行动。​​​​</p>
+        <div style="max-width:800px;margin:0 auto;">
+          <p style="font-size: 16px; line-height: 1.9; color: var(--ink-body); white-space: pre-wrap;">没有虚头八脑的评头论足，而是坐在你同一张桌旁、替你把关的 AI型CFO 与决策陪伴人。17 年财务、审计、投资与经营管理经历：从 500 强审计经理，到上市公司投资部负责人，再到中大型企业副总裁，主导过并购重组、IPO 筹划、股权融资等多个亿级项目。我不做泛泛的数字化口号，只用事实底稿、责任边界与可验证的下一步，帮企业决策人看清问题、找准经营卡点，助力成长型企业做好经营决策与资本行动。​​​​</p>
         </div>
       </div>
     </section>
     <!-- === 方法论验证带：研报拆解（压缩版） === -->
-    <section class="section-pad" style="padding-top:20px;padding-bottom:20px;" data-page-node-id="QewYAutBrSrEkIpgDV6ibS">
-      <div class="container" data-page-node-id="8rTyvNgPA5cLyyWWiLzfiK">
-        <div style="border:1px solid var(--border);border-radius:12px;padding:24px 28px;background:var(--bg-surface);" data-page-node-id="GZlf8M94ocJpdND20Djuqq">
-          <div style="display:flex;align-items:baseline;gap:12px;margin-bottom:12px;flex-wrap:wrap;" data-page-node-id="SzRjfVsJxuy11rkZox4yzO">
+    <section class="section-pad" style="padding-top:20px;padding-bottom:20px;">
+      <div class="container">
+        <div style="border:1px solid var(--border);border-radius:12px;padding:24px 28px;background:var(--bg-surface);">
+          <div style="display:flex;align-items:baseline;gap:12px;margin-bottom:12px;flex-wrap:wrap;">
             
           </div>
-          <h3 style="font-family:var(--serif);font-size:20px;color:var(--ink);margin-bottom:8px;" data-page-node-id="6cORpoh3HdxMuY2lI64GYA">同一套穿透标准，也用在巨头身上</h3>
-          <p style="font-size:14px;color:var(--ink-muted);margin-bottom:16px;" data-page-node-id="LGBgU1czFPx18BAq4AzQ9A">以下为基于公开财报与工商底稿的深度拆解（非服务案例），验证前线 CFO 的算账方法论。</p>
-          <div class="research-strip" style="display:flex;gap:24px;flex-wrap:wrap;" data-page-node-id="Z8qLwogf6EhSYlhZO3fuc7">
-            <a href="posts/20260515追觅系股权架构图.html" target="_blank" rel="noopener" style="flex:1;min-width:200px;text-decoration:none;display:block;" data-page-node-id="lGZufmqpnbfpUaJsLE2JXn">
-              <div style="font-size:13px;color:var(--teal);font-weight:600;margin-bottom:4px;" data-page-node-id="WHF6DXoV8l9QVN3HUcXTlw">资本与股权穿透 ↗</div>
-              <div style="font-size:14px;color:var(--ink);line-height:1.5;" data-page-node-id="byNZXHU0EIxMKuC76vCZpG">追觅系股权架构：241 万母公司如何撬动 252 亿基金矩阵</div>
+          <h3 style="font-family:var(--serif);font-size:20px;color:var(--ink);margin-bottom:8px;">同一套穿透标准，也用在巨头身上</h3>
+          <p style="font-size:14px;color:var(--ink-muted);margin-bottom:16px;">以下为基于公开财报与工商底稿的深度拆解（非服务案例），验证前线 CFO 的算账方法论。</p>
+          <div class="research-strip" style="display:flex;gap:24px;flex-wrap:wrap;">
+            <a href="posts/20260515追觅系股权架构图.html" target="_blank" rel="noopener" style="flex:1;min-width:200px;text-decoration:none;display:block;">
+              <div style="font-size:13px;color:var(--teal);font-weight:600;margin-bottom:4px;">资本与股权穿透 ↗</div>
+              <div style="font-size:14px;color:var(--ink);line-height:1.5;">追觅系股权架构：241 万母公司如何撬动 252 亿基金矩阵</div>
             </a>
-            <a href="posts/20260725挚文集团(陌陌)补税5.479亿案详解.html" target="_blank" rel="noopener" style="flex:1;min-width:200px;text-decoration:none;display:block;" data-page-node-id="s6bBAQA4qhgtu3SyCB4kNI">
-              <div style="font-size:13px;color:var(--teal);font-weight:600;margin-bottom:4px;" data-page-node-id="fQdgHX925zCeskUK1Pw9YM">财税合规与穿透红线 ↗</div>
-              <div style="font-size:14px;color:var(--ink);line-height:1.5;" data-page-node-id="PD3CuFQ2FrNVRdNVFFRyyX">挚文集团（陌陌）补税 5.479 亿案深度拆解</div>
+            <a href="posts/20260725挚文集团(陌陌)补税5.479亿案详解.html" target="_blank" rel="noopener" style="flex:1;min-width:200px;text-decoration:none;display:block;">
+              <div style="font-size:13px;color:var(--teal);font-weight:600;margin-bottom:4px;">财税合规与穿透红线 ↗</div>
+              <div style="font-size:14px;color:var(--ink);line-height:1.5;">挚文集团（陌陌）补税 5.479 亿案深度拆解</div>
             </a>
-            <a href="posts/20260625_车企DPO对比_视频素材.html" target="_blank" rel="noopener" style="flex:1;min-width:200px;text-decoration:none;display:block;" data-page-node-id="6IAvZFCyIatPXVXlwvFP2Q">
-              <div style="font-size:13px;color:var(--teal);font-weight:600;margin-bottom:4px;" data-page-node-id="u75OYDBlk9a5P06esHESZ4">现金流与产业链账期 ↗</div>
-              <div style="font-size:14px;color:var(--ink);line-height:1.5;" data-page-node-id="gQ7JZ1E76SSz0MjWp4xMhv">14 家车企 DPO 账期实测：应收应付错配的隐形失血</div>
+            <a href="posts/20260625_车企DPO对比_视频素材.html" target="_blank" rel="noopener" style="flex:1;min-width:200px;text-decoration:none;display:block;">
+              <div style="font-size:13px;color:var(--teal);font-weight:600;margin-bottom:4px;">现金流与产业链账期 ↗</div>
+              <div style="font-size:14px;color:var(--ink);line-height:1.5;">14 家车企 DPO 账期实测：应收应付错配的隐形失血</div>
             </a>
           </div>
         </div>
       </div>
     </section>
     <!-- === 底稿库横幅（压缩版） === -->
-    <section class="section-pad" style="padding-top:0;padding-bottom:20px;" data-page-node-id="YgjBmkdYi5MIUWEtcEr548">
-      <div class="container" data-page-node-id="390FfgA8JR3v7pHlcCstoj">
-        <a href="index.html#insights" class="showroom-banner" style="display:flex;align-items:center;justify-content:space-between;gap:16px;border:1px solid var(--border);border-radius:12px;padding:20px 28px;background:linear-gradient(135deg,#f8fafc 0%,#e6f5f2 100%);text-decoration:none;flex-wrap:wrap;" data-page-node-id="zkKo0v7479QFgINoHXgLbL">
-          <div data-page-node-id="nY9O2gxdwowGw8OTgc2bja">
-            <div style="font-size:13px;color:var(--teal);font-weight:600;margin-bottom:4px;" data-page-node-id="9F4RZJ50u0aGO6QbZO7qh6">YUER FINANCE · RESEARCH LAB</div>
-            <div style="font-family:var(--serif);font-size:18px;color:var(--ink);" data-page-node-id="ScK2omWuSCEp0EFW9El9n4">有二财经 · 整车与 AI 科技穿透底稿库（60+ 篇深度研报）</div>
+    <section class="section-pad" style="padding-top:0;padding-bottom:20px;">
+      <div class="container">
+        <a href="index.html#insights" class="showroom-banner" style="display:flex;align-items:center;justify-content:space-between;gap:16px;border:1px solid var(--border);border-radius:12px;padding:20px 28px;background:linear-gradient(135deg,#f8fafc 0%,#e6f5f2 100%);text-decoration:none;flex-wrap:wrap;">
+          <div>
+            <div style="font-size:13px;color:var(--teal);font-weight:600;margin-bottom:4px;">YUER FINANCE · RESEARCH LAB</div>
+            <div style="font-family:var(--serif);font-size:18px;color:var(--ink);">有二财经 · 整车与 AI 科技穿透底稿库（60+ 篇深度研报）</div>
           </div>
-          <span style="font-size:14px;color:var(--teal);font-weight:600;white-space:nowrap;" data-page-node-id="oeSJZK0c09FAtzsifwd3P4">进入展厅 →</span>
+          <span style="font-size:14px;color:var(--teal);font-weight:600;white-space:nowrap;">进入展厅 →</span>
         </a>
       </div>
     </section>
     <!-- === 新增模块：Dan Cumberland 式直球 FAQ === -->
-    <section class="section-pad" id="faq" data-page-node-id="oadceMajMABHZnk6hiWdMX">
-      <div class="container" data-page-node-id="3PpF1c8cCszmbHwjb9FYb7">
-        <div class="sec-head" data-page-node-id="WePqTT6s9S9enCrwkPXzVO">
+    <section class="section-pad" id="faq">
+      <div class="container">
+        <div class="sec-head">
           
-          <h2 class="sec-title" data-page-node-id="FrL2Rsx54QOO1AapFktnMS">决定沟通前，你可能关心的 4 个问题</h2>
-          <p class="sec-desc" data-page-node-id="t3YwHaGAbRNKHvzKlFDMVp">把敏感问题摆在台面上说清楚，不浪费任何一位企业决策人的时间。</p>
+          <h2 class="sec-title">决定沟通前，你可能关心的 4 个问题</h2>
+          <p class="sec-desc">把敏感问题摆在台面上说清楚，不浪费任何一位企业决策人的时间。</p>
         </div>
 
-        <div class="faq-grid" data-page-node-id="8rClC1N2CZ98a25aJhWNrG">
-          <div class="faq-item" data-page-node-id="iVvv2PTYxOi8m52E7p4uh4">
-            <h4 data-page-node-id="fHQJbpFJW8u8rtioeqUKmr"><span class="faq-q" data-page-node-id="pk5pGADBC0Tesdn9aRKx2C">Q1.</span>你们主要服务多大体量的企业？</h4>
-            <p data-page-node-id="qjDPp7OOjcbzMSZXukgGbh">核心聚焦年营收 <strong data-page-node-id="P4VaMugAFcItEIaC2eBl9l">3,000 万至 5 亿</strong> 的成长型企业（制造业、供应链、跨境与科技服务）。刚起步的小微企业尚不需要复杂的财务与资本穿透；而体量在这个区间的企业，往往业务跑得极快，但账期、涉税和股权风险隐患最重，最需要前线 AI型CFO 定盘。</p>
+        <div class="faq-grid">
+          <div class="faq-item">
+            <h3><span class="faq-q">Q1.</span>你们主要服务多大体量的企业？</h3>
+            <p>核心聚焦年营收 <strong>3,000 万至 5 亿</strong> 的成长型企业（制造业、供应链、跨境与科技服务）。刚起步的小微企业尚不需要复杂的财务与资本穿透；而体量在这个区间的企业，往往业务跑得极快，但账期、涉税和股权风险隐患最重，最需要前线 AI型CFO 定盘。</p>
           </div>
 
-          <div class="faq-item" data-page-node-id="6CJU0ajssuUUOMAEfJ6CI3">
-            <h4 data-page-node-id="H2YQunEGLoz4skEjqJM4uh"><span class="faq-q" data-page-node-id="8Xb6jVpPseOebis4Y9lqgS">Q2.</span>我们的核心财务数据和内账怎么保密？</h4>
-            <p data-page-node-id="4nrbUszNBdRoKasttdOHwC">数据安全是底线。沟通第一天即可签署具备法律效力的《双向保密协议（NDA）》。在初诊与专项备忘录阶段，完全支持使用<strong data-page-node-id="CdfN4lzIO8FPynr4iD6U4N">脱敏科目汇总表与经营台账</strong>进行穿透测算，无需导出任何敏感客户名单，核心数据 100% 留在你自己的企业内部。</p>
+          <div class="faq-item">
+            <h3><span class="faq-q">Q2.</span>我们的核心财务数据和内账怎么保密？</h3>
+            <p>数据安全是底线。沟通第一天即可签署具备法律效力的《双向保密协议（NDA）》。在初诊与专项备忘录阶段，完全支持使用<strong>脱敏科目汇总表与经营台账</strong>进行穿透测算，无需导出任何敏感客户名单，核心数据 100% 留在你自己的企业内部。</p>
           </div>
 
-          <div class="faq-item" data-page-node-id="kBV7LzeGlqp2hBrif44euf">
-            <h4 data-page-node-id="UTQYypljTkb3HOEyUNhLjw"><span class="faq-q" data-page-node-id="Evx4fvQ0B7UfF56KUcX24B">Q3.</span>如果我司内部老财务团队配合度不高、甚至抵触怎么办？</h4>
-            <p data-page-node-id="z3ttjNN7OUm2WgJWeeAj9d">这非常普遍。内部财务往往怕“被挑刺”或“被替代”。我们的定位是<strong data-page-node-id="Qog5dpvYcm5Vj0ZDabQOv4">给老板当 AI型CFO、给财务团队配武器</strong>——帮他们把繁琐的数据核对和测算模型搭好，由我们承担专业判断责任。当财务团队发现这不是来抓替罪羊、而是帮他们减负避险时，阻力自然化解。</p>
+          <div class="faq-item">
+            <h3><span class="faq-q">Q3.</span>如果我司内部老财务团队配合度不高、甚至抵触怎么办？</h3>
+            <p>这非常普遍。内部财务往往怕“被挑刺”或“被替代”。我们的定位是<strong>给老板当 AI型CFO、给财务团队配武器</strong>——帮他们把繁琐的数据核对和测算模型搭好，由我们承担专业判断责任。当财务团队发现这不是来抓替罪羊、而是帮他们减负避险时，阻力自然化解。</p>
           </div>
 
-          <div class="faq-item" data-page-node-id="Eb1lCtC4Sm11h6he2g99Hj">
-            <h4 data-page-node-id="SXkfJTU3AD3Ynj0Wx8ENLv"><span class="faq-q" data-page-node-id="Sd9kDoYC38boUvUQe8111X">Q4.</span>为什么不直接签常年顾问，而是先做一份「专项备忘录」？</h4>
-            <p data-page-node-id="m7KYZPUk94HPUgYiHgHv9g">传统咨询最让人反感的就是上来收几十万顾问费，最后给一堆不痛不痒的 PPT。我们主张<strong data-page-node-id="K8z5lNV6y0gNLQ1nBFuzaV">“一患一策、先见真章”</strong>：先用 3~5 天把你眼下最卡的一件事（接大单测算、涉税自查或股权安排）算透，交出一份能上董事会拍板的硬底稿。觉得真正值回票价，再谈长期陪跑。</p>
+          <div class="faq-item">
+            <h3><span class="faq-q">Q4.</span>为什么不直接签常年顾问，而是先做一份「专项备忘录」？</h3>
+            <p>传统咨询最让人反感的就是上来收几十万顾问费，最后给一堆不痛不痒的 PPT。我们主张<strong>“一患一策、先见真章”</strong>：先用 3~5 天把你眼下最卡的一件事（接大单测算、涉税自查或股权安排）算透，交出一份能上董事会拍板的硬底稿。觉得真正值回票价，再谈长期陪跑。</p>
           </div>
         </div>
       </div>
     </section>
     <!-- === 联系与预约 === -->
-    <section class="closing-wrap" id="consult" data-page-node-id="uGobYU9mBn39Yl8aC6gfYY">
-      <div class="container" data-page-node-id="a64AIctCyuE98vfOHZ1fDc">
-        <div class="closing-card" data-page-node-id="lLYbyE8rLY0D75eGcKqpdX">
-          <div class="contact-box" data-page-node-id="588IkaDShHCUdKqV8VOI0q">
-            <div class="contact-status" data-page-node-id="ud0UCn7zfjcPpW1G8JJ90m">
-              <span class="status-dot" data-page-node-id="KVbaPls0Qj6clulqJTkxAk"></span>
-              
-            </div>
-            <h4 data-page-node-id="nM7wHHAZaErv4d2FLgf8IM">预约 30 分钟闭门初诊</h4>
-            <p data-page-node-id="WarSCLlPLV8EpFyKe3QXoU" style="">由何斌亲自电话连线：听清企业现状，识别首要卡点。​​</p>
-            <a href="tools/企业财务AI体检（定版）.html" class="btn-contact-main" data-page-node-id="32CKIPSC9qUPEZiG7Jz3FR">先做体检并预约初诊 →</a>
-    <div style="margin-top:32px;padding-top:24px;border-top:1px solid var(--line);display:flex;gap:32px;align-items:center;justify-content:center;flex-wrap:wrap;" data-page-node-id="dQqE2GqRv1esM3pRI1RwDe">
-      <div style="text-align:center;" data-page-node-id="qwTxzPlbfJpCgvU17uMuNo">
-        <img src="assets/IMG_20261019_142020.jpg" alt="何斌微信二维码" style="width:140px;height:140px;border-radius:8px;border:1px solid var(--border);object-fit:cover;" data-page-node-id="8534rIrNHXmn0DIER0Jx1C">
+    <section class="closing-wrap" id="consult">
+      <div class="container">
+        <div class="closing-card">
+          <div class="contact-box">
+            <h3>预约 30 分钟闭门初诊</h3>
+            <p>由何斌亲自电话连线：听清企业现状，识别首要卡点。​​</p>
+            <a href="tools/企业财务AI体检（定版）.html" class="btn-contact-main">先做体检并预约初诊 →</a>
+    <div style="margin-top:32px;padding-top:24px;border-top:1px solid var(--border);display:flex;gap:32px;align-items:center;justify-content:center;flex-wrap:wrap;">
+      <div style="text-align:center;">
+        <img src="assets/IMG_20261019_142020.jpg" alt="何斌微信二维码" style="width:140px;height:140px;padding:12px;box-sizing:content-box;background:#fff;border-radius:6px;border:1px solid var(--border);object-fit:contain;">
         
       </div>
-      <div style="text-align:left;" data-page-node-id="lbesNmJ0NGbV6KBgQuf4M1">
-        <div style="font-size: 15px; font-weight: 600; margin-bottom: 8px;" data-page-node-id="hf8Yrkzerb9xqC9B1ydyoN">扫码加微信直接联系​</div>
-        <div style="font-size:14px;color:var(--ink-muted);margin-bottom:4px;" data-page-node-id="6pGHyCDAYbX6f9H8aucxD6">电话：<span style="color: var(--ink);" data-page-node-id="GQRZZwO7xbCaaGFjI4ze85">13667083743</span></div>
-        <div style="font-size:14px;color:var(--ink-muted);margin-bottom:4px;" data-page-node-id="EQ4gepOGCwYiz5ZpK10wXa">微信：<span style="color:var(--ink);font-family:var(--mono);" data-page-node-id="yQbn7qe2pla0BEDLlIBqDt">593090320</span> <button onclick="navigator.clipboard.writeText('593090320');var b=this;b.textContent='\u2705 \u5df2\u590d\u5236';setTimeout(function(){b.textContent='\u4e00\u952e\u590d\u5236'},2000);" style="font-size:12px;color:var(--teal);border:1px solid var(--teal);border-radius:12px;padding:2px 10px;margin-left:6px;cursor:pointer;background:#fff;" data-page-node-id="4ARvyjEBha4ibY2FcDzHpg">一键复制</button></div>
-        <div style="font-size: 13px; color: var(--ink-muted); white-space: pre-wrap;" data-page-node-id="duATENRa9gS73K0hNmBxqs">工作时间：周一至周日 9:00-18:00​​</div>
+      <div style="text-align:left;">
+        <div style="font-size: 15px; font-weight: 600; margin-bottom: 8px;">扫码加微信直接联系​</div>
+        <div style="font-size:14px;color:var(--ink-muted);margin-bottom:4px;">电话：<span style="color: var(--ink);">13667083743</span></div>
+        <div style="font-size:14px;color:var(--ink-muted);margin-bottom:4px;">微信：<span style="color:var(--ink);font-family:var(--mono);">593090320</span> <button onclick="navigator.clipboard.writeText('593090320');var b=this;b.textContent='\u2705 \u5df2\u590d\u5236';setTimeout(function(){b.textContent='\u4e00\u952e\u590d\u5236'},2000);" style="font-size:12px;color:var(--teal);border:1px solid var(--teal);border-radius:12px;padding:6px 12px;margin-left:6px;cursor:pointer;background:#fff;">一键复制</button></div>
+        <div style="font-size: 13px; color: var(--ink-muted); white-space: pre-wrap;">工作时间：周一至周日 9:00-18:00​​</div>
       </div>
     </div>
             
@@ -1548,21 +1555,21 @@
     </section>
   </main>
 
-  <footer class="cfo-footer" data-page-node-id="hnzAgMdYdf4DnTx01dhvrt">
-    <div class="container" data-page-node-id="qhyCsEj1HVVxlSADg0DHYB">
+  <footer class="cfo-footer">
+    <div class="container">
       <p>AI 首席财务官 · 帮企业看清问题、算清账</p>
-      <div style="margin:16px 0;display:flex;gap:20px;justify-content:center;flex-wrap:wrap;align-items:center;" data-page-node-id="fHT9oYODcXWeJbszhOWhqv">
-        <span style="color:var(--ink-muted);font-size:14px;" data-page-node-id="DT6O7csiQGOL4ep4OewlqM">更多内容：</span>
-        <span style="color:var(--teal);font-size:14px;" data-page-node-id="RXOMB4pt17oaQTy9wFzrOZ">抖音</span>
-        <span style="color:var(--teal);font-size:14px;" data-page-node-id="OzIdBarblaaDIdeT2NQW3X">视频号</span>
-        <span style="color:var(--teal);font-size:14px;" data-page-node-id="QH7oC0JM4ZXwKtYFMyfTAn">公众号</span>
-        <span style="color:var(--teal);font-size:14px;" data-page-node-id="1SP1sRB591CcN2iraElFJU">小红书</span>
+      <div style="margin:16px 0;display:flex;gap:20px;justify-content:center;flex-wrap:wrap;align-items:center;">
+        <span style="color:var(--ink-muted);font-size:14px;">更多内容：</span>
+        <span style="color:var(--teal);font-size:14px;">抖音</span>
+        <span style="color:var(--teal);font-size:14px;">视频号</span>
+        <span style="color:var(--teal);font-size:14px;">公众号</span>
+        <span style="color:var(--teal);font-size:14px;">小红书</span>
       </div>
-      <p style="margin:0;color:#94A3B8;" data-page-node-id="eutcMsNUSvcMyHhGGEylvU">© 2026 有二财经 / AI 首席财务官 · All Rights Reserved.</p>
+      <p style="margin:0;color:var(--ink-muted);">© 2026 有二财经 / AI 首席财务官 · All Rights Reserved.</p>
     </div>
   </footer>
 
-  <script data-page-node-id="fTOjICvy2sdHAMLfdsmQIg">
+  <script>
     // 1. 顶部阅读进度条
     const progressBar = document.getElementById('scrollProgress');
     function updateProgress() {
@@ -1573,6 +1580,8 @@
       if (progressBar) progressBar.style.width = pct.toFixed(1) + '%';
     }
     window.addEventListener('scroll', updateProgress, { passive: true });
+    window.addEventListener('resize', updateProgress, { passive: true });
+    updateProgress();
 
     // 2. 账期与资金锁死实时计算器
     const revSlider = document.getElementById('revSlider');
@@ -1615,6 +1624,7 @@
     [revSlider, dsoSlider, costSlider].forEach(el => {
       if (el) el.addEventListener('input', updateCalc);
     });
+    updateCalc();
   </script>
 
 
