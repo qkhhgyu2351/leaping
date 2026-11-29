@@ -16,8 +16,8 @@
   --accent-glow:  rgba(158, 107, 82, 0.22);
   --accent2:      #6E6C65;   /* 暖调中性灰 */
   --seal-red:     #B84A39;   /* 朱砂印章红 */
-  --tiffany:      #0ABAB5;   /* 蒂芙尼蓝（标题主色） */
-  --tiffany-deep: #079692;   /* 深蒂芙尼蓝（悬停/强调态） */
+  --tiffany:      #0A7E7B;   /* 深蒂芙尼青（标题主色，提升浅底对比度） */
+  --tiffany-deep: #065F5D;   /* 深松石青（悬停/强调态） */
   --line:         #E6E2D8;   /* 柔和纸纹分隔线 */
   --line-soft:    rgba(158, 107, 82, 0.16);
   --date-ink:     #948F84;   /* 日期暖灰 */
@@ -182,7 +182,7 @@
 
 /* === 3. 基础重置与全局背景肌理 === */
 * { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; overflow-x: clip; }
 body {
   background-color: var(--bg);
   background-image:
@@ -194,9 +194,10 @@ body {
   line-height: 1.85;
   letter-spacing: 0.01em;
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 a { color: inherit; text-decoration: none; }
+:is(a, button, input):focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 img { max-width: 100%; }
 [hidden] { display: none !important; }
 
@@ -217,8 +218,6 @@ img { max-width: 100%; }
 .ambient-canvas {
   position: fixed;
   inset: 0;
-  width: 100vw;
-  height: 100vh;
   pointer-events: none;
   z-index: 45; /* 高于顶栏(40)：粒子飘过导航栏，顶部浑然一体；仍低于回顶(60)/灯箱(120) */
   opacity: 1;
@@ -323,7 +322,7 @@ img { max-width: 100%; }
   font-weight: 600;
   letter-spacing: 0.6px;
   color: var(--ink-soft);
-  transition: all 0.4s var(--ease-out-expo);
+  transition: color 0.35s var(--ease-out-expo), background-color 0.35s var(--ease-out-expo), opacity 0.35s ease, transform 0.35s var(--ease-out-expo), box-shadow 0.35s ease;
 }
 /* 菜单前的呼吸光点 */
 .topbar .menu::before {
@@ -1454,7 +1453,7 @@ body.pg-archive .page-head::before {
   letter-spacing: 1.2px;
   color: var(--accent-deep);
   box-shadow: 0 6px 20px rgba(158, 107, 82, 0.08);
-  transition: all 0.4s var(--ease-out-expo);
+  transition: color 0.35s var(--ease-out-expo), background-color 0.35s var(--ease-out-expo), border-color 0.35s ease, transform 0.35s var(--ease-out-expo), box-shadow 0.35s ease;
 }
 .more-days a:hover {
   background: var(--accent);
@@ -1487,7 +1486,7 @@ body.pg-archive .page-head::before {
   letter-spacing: 0.08em;
   cursor: pointer;
   box-shadow: 0 6px 22px rgba(28, 26, 23, 0.08);
-  transition: all 0.35s var(--ease-out-expo);
+  transition: color 0.35s var(--ease-out-expo), background-color 0.35s var(--ease-out-expo), border-color 0.35s ease, transform 0.35s var(--ease-out-expo), box-shadow 0.35s ease;
 }
 .bgm-toggle:hover {
   color: var(--accent-deep);
@@ -1559,7 +1558,7 @@ body.pg-archive .page-head::before {
   letter-spacing: 0.8px;
   text-align: center;
   box-shadow: 0 4px 14px rgba(28, 26, 23, 0.05);
-  transition: all 0.3s var(--ease-out-expo);
+  transition: color 0.3s var(--ease-out-expo), background-color 0.3s var(--ease-out-expo), border-color 0.3s ease, transform 0.3s var(--ease-out-expo), box-shadow 0.3s ease;
 }
 .page-nav a:hover,
 .page-nav a:focus-visible {
@@ -1568,7 +1567,6 @@ body.pg-archive .page-head::before {
   background: #FFF;
   transform: translateY(-2px);
   box-shadow: 0 8px 20px rgba(158, 107, 82, 0.15);
-  outline: none;
 }
 
 /* 照片全屏柔光灯箱（Lightbox） */
@@ -1632,7 +1630,7 @@ body.pg-archive .page-head::before {
 
 .entry.tif-cap::before,
 .article.tif-cap::before {
-  background-color: #0ABAB5;
+  background-color: var(--tiffany);
   background-blend-mode: multiply;
 }
 .entry.has-bg.tif-cap::before,
@@ -1871,6 +1869,25 @@ body.pg-archive .page-head::before {
    的常驻循环，前庭敏感的人会不适。此处统一停掉：动画/过渡压到瞬时完成，
    平滑滚动改为直达。正文淡入（opacity 0 → 1）仍会瞬间完成，内容不会丢。
    ============================================================ */
+/* 触屏设备（手机/平板）无 hover 交互，照片与聊天截图默认清晰显示 */
+@media (hover: none) {
+  .entry .photo,
+  .article .photo,
+  .entry--dim .photo,
+  .entry .photo[src*="weixin-"],
+  .article .photo[src*="weixin-"],
+  .entry .photo[src*="20260819-carina-chat"],
+  .article .photo[src*="20260819-carina-chat"],
+  .entry .photo-gallery--dream .photo,
+  .article .photo-gallery--dream .photo,
+  .entry .photo[src*="20261003-autumn-flowers"],
+  .article .photo[src*="20261003-autumn-flowers"] {
+    opacity: 0.96;
+    filter: none;
+    mix-blend-mode: normal;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after {
