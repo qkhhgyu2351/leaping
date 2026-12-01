@@ -763,7 +763,6 @@ body.editing .slide *,body.editing .slide .brow .fill,body.editing .slide .wf .b
   align-items:center !important;
   text-align:center !important;
   gap:0 !important;
-  position:relative;
 }
 .cover .slide::before{display:none !important;}
 .cover .kick{
@@ -921,7 +920,6 @@ body.anim-ready .cover .slide.is-visible .cover-info{opacity:1;transform:transla
 .slide.end{
   padding-top:64px !important;
   justify-content:center !important;
-  position:relative;
 }
 .slide.end::before{
   content:"";position:absolute;top:0;left:0;right:0;height:5px;
@@ -1034,6 +1032,20 @@ body.anim-ready .slide.is-visible .punch,
 body.anim-ready .slide.is-visible .open-svg,
 body.anim-ready .slide.is-visible .hit{transition-delay:.16s}
 
+
+/* ==================== MOBILE VIEWPORT & COVER FIT FIX ==================== */
+.slide{position:absolute !important;top:0 !important;left:0 !important;}
+.stage-wrap{overflow:hidden;}
+@media (max-width:820px){
+  #deck{padding:46px 0 32px !important;}
+  .stage-wrap{margin:6px auto !important;}
+  #draftBar{top:6px !important;left:8px !important;}
+  #topTools{top:6px !important;right:8px !important;}
+}
+@media (max-width:820px) and (orientation:portrait){
+  #rotateHint{top:auto !important;bottom:0 !important;}
+}
+
 </style>
 </head>
 <body>
@@ -1047,7 +1059,7 @@ body.anim-ready .slide.is-visible .hit{transition-delay:.16s}
 <div id="deck">
 
   <!-- ==================== 01 封面 ==================== -->
-  <div class="stage-wrapcover"><div class="slide">
+  <div class="stage-wrap cover"><div class="slide">
       <div class="kick">江西文演集团 · 专题培训</div>
       <h1>收入成本<span class="q">核算匹配</span></h1>
       <p class="lead">收入确认、项目成本归集与业财配比实务</p>
