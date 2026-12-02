@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>收入成本核算匹配｜江西文演集团专题培训</title>
-<meta name="description" content="江西文演集团项目成本核算与收入确认专题培训，七个真实案例，主讲何斌，2026 年 12 月。">
+<meta name="description" content="江西文演集团收入成本核算匹配专题培训，五个真实案例与项目真毛利实务，主讲何斌，2026 年 12 月。">
 <style>
 /* Hallmark v2.0.0 · redesign: full · theme: almanac (deal: manual) · genre: editorial · job: teach, a 23-sheet case deck projected in the room, edited and saved in place, printed as a handout · shape: Index-First deck on slate, every case a ruled sheet · hero: Settled, left-aligned cover · signature: each case's before and after figures set as one bar chart beside the one number that hurt · nav: none, the deck scrolls · footer: a running foot per sheet, the course left, the story and folio right · copy: trimmed punctuation only, every fact and line kept */
 /* Hallmark · pre-emit critique: P5 H4 E4 S5 R5 V4 · weakest: H, seven case sheets share one composition by design; each leads with its own chart and its own figure so the squint test still finds the number */
@@ -139,7 +139,7 @@ h1 .r,h2 .r,h1 .hl,h2 .hl{color:inherit;}
   display:flex;align-items:baseline;gap:10px;
   font-family:var(--font-display);font-size:52px;font-weight:700;line-height:1.1;letter-spacing:-0.02em;color:var(--color-ink);
 }
-.i-name span{font-size:16px;font-weight:400;letter-spacing:0.02em;color:var(--color-muted);}
+.i-name span{font-size:17px;font-weight:500;letter-spacing:0.02em;color:var(--color-accent);}
 .i-creds{
   display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:16px 0 24px;
   font-size:18px;font-weight:600;color:var(--color-ink);
@@ -200,46 +200,12 @@ h1 .r,h2 .r,h1 .hl,h2 .hl{color:inherit;}
 }
 .src{font-size:var(--text-2xs);line-height:1.5;color:var(--color-muted);margin-top:var(--space-xs);}
 
-/* ---- 按钮 ---- */
-.btn-pop,.btn-inline{
-  font:500 var(--text-sm)/1 var(--font-display);border-radius:var(--radius-pill);cursor:pointer;
-  min-height:44px;padding:0 var(--space-lg);transition:background-color .15s ease,color .15s ease,border-color .15s ease;
-}
-.btn-pop{
-  position:absolute;right:var(--space-4xl);top:var(--space-2xl);z-index:40;
-  background:transparent;color:var(--color-ink);border:var(--rule-hair) solid var(--color-ink);
-}
-.btn-pop:hover{background:var(--color-ink);color:var(--color-sheet);}
-.btn-inline{
-  align-self:flex-start;margin-top:var(--space-lg);
-  background:var(--color-accent);color:var(--color-accent-ink);border:var(--rule-hair) solid var(--color-accent);
-}
-.btn-inline:hover{background:var(--color-accent-2);border-color:var(--color-accent-2);}
-.btn-pop:active,.btn-inline:active{transform:translateY(1px);}
-.btn-pop:focus-visible,.btn-inline:focus-visible,.px:focus-visible,.opt:focus-visible,.jc:focus-visible,#rotateHint:focus-visible,#qwEditBtn:focus-visible,#qwEditBar button:focus-visible,.sl input:focus-visible{
+/* ---- 焦点与交互 ---- */
+.toc-row:focus-visible,#rotateHint:focus-visible,#qwEditBtn:focus-visible,#qwEditBar button:focus-visible,#tocBtn:focus-visible,.toc-close:focus-visible,.toc-item:focus-visible{
   outline:var(--rule-bar) solid var(--color-focus);outline-offset:var(--space-3xs);
 }
 
-/* ---- 来龙去脉弹层 ---- */
-.pop{
-  display:none;position:absolute;left:var(--space-4xl);top:var(--space-3xl);width:1136px;height:600px;z-index:50;
-  background:var(--color-sheet);border:var(--rule-hair) solid var(--color-rule-2);border-top:var(--rule-bar) solid var(--color-ink);
-  box-shadow:0 0 0 200px var(--color-veil);padding:var(--space-lg) var(--space-2xl);
-}
-.pop .ph{display:flex;justify-content:space-between;align-items:center;}
-.pop .pt{font-family:var(--font-display);font-size:var(--text-title);font-weight:600;color:var(--color-ink);}
-.px{
-  font:500 var(--text-sm)/1 var(--font-display);color:var(--color-ink);background:transparent;cursor:pointer;
-  border:var(--rule-hair) solid var(--color-ink);border-radius:var(--radius-pill);min-height:44px;padding:0 var(--space-lg);
-  transition:background-color .15s ease,color .15s ease;
-}
-.px:hover{background:var(--color-ink);color:var(--color-sheet);}
-.pop .pl{border-top:var(--rule-hair) solid var(--color-rule);margin:var(--space-sm) 0 var(--space-xs);}
-.pop svg{width:100%;display:block;font-family:var(--font-body);}
-.pop .pn{font-size:var(--text-body);line-height:1.6;color:var(--color-ink-2);margin-top:var(--space-2xs);border-top:var(--rule-bar) solid var(--color-rule-2);padding-top:var(--space-sm);}
-.pop .pn b{color:var(--color-ink);}
-
-/* ---- 回到文演：情形与算法 ---- */
+/* ---- 实务场景列表 ---- */
 .scenes{margin-top:var(--space-lg);border-top:var(--rule-bar) solid var(--color-rule-2);}
 .sc{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:var(--space-2xl);align-items:baseline;padding:var(--space-sm) 0;border-bottom:var(--rule-hair) solid var(--color-rule);}
 .sc .w{font-size:var(--text-lead);font-weight:600;color:var(--color-ink);line-height:1.45;}
@@ -253,9 +219,8 @@ h1 .r,h2 .r,h1 .hl,h2 .hl{color:inherit;}
 .opts{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:var(--space-lg);margin-top:var(--space-xl);}
 .opt{
   border:var(--rule-hair) solid var(--color-rule-2);border-radius:var(--radius-card);background:var(--color-sheet);
-  padding:var(--space-lg);cursor:pointer;transition:border-color .15s ease,background-color .15s ease;
+  padding:var(--space-lg);cursor:default;
 }
-.opt:hover{border-color:var(--color-accent);}
 .opt .k{font:500 var(--text-sm)/1 var(--font-outlier);color:var(--color-muted);}
 .opt .v{font:500 var(--text-big)/1.1 var(--font-outlier);font-variant-numeric:tabular-nums;letter-spacing:-0.04em;color:var(--color-ink);margin-top:var(--space-sm);}
 .opt .x{font-size:var(--text-xs);color:var(--color-muted);margin-top:var(--space-xs);}
@@ -696,43 +661,7 @@ body.anim-ready .slide.is-visible .wf .row:nth-child(4) .bar{transition-delay:.4
 body.anim-ready .slide.is-visible .wf .row:nth-child(5) .bar{transition-delay:.50s}
 body.anim-ready .slide.is-visible .wf .row:nth-child(6) .bar{transition-delay:.62s}
 
-/* Living accents (matching geshui dynamic feel, Almanac palette) */
-.slide.is-visible .brow.red .fill,
-.slide.is-visible .wf .bar.net{
-  animation:beaconBar 2.8s ease-in-out 1s infinite;
-}
-.slide.is-visible .hit,
-.slide.is-visible .open-kpi:first-child{
-  animation:warningPulse 3.4s ease-in-out 1.1s infinite;
-}
-.slide.is-visible .i-node .dot{
-  animation:dotRipple 2.6s cubic-bezier(.4,0,.6,1) infinite;
-}
-.slide.is-visible .i-node:nth-child(2) .dot{animation-delay:.45s}
-.slide.is-visible .i-node:nth-child(3) .dot{animation-delay:.90s}
-.slide.is-visible .i-node:nth-child(4) .dot{animation-delay:1.35s}
-
-/* SVG animated dashed flow & accent node pulse */
-svg line[stroke-dasharray]{
-  animation:dashFlow 1.8s linear infinite;
-}
-svg circle[style*="var(--color-accent)"]{
-  animation:pulseGlow 2.4s ease-in-out infinite;
-}
-
-/* Shimmer CTA on case detail button */
-.btn-pop{overflow:hidden}
-.btn-pop::after{
-  content:"";position:absolute;top:0;left:0;width:45%;height:100%;
-  background:linear-gradient(90deg,transparent,rgba(255,255,255,.32),transparent);
-  animation:shimmerSweep 3.8s cubic-bezier(.4,0,.2,1) infinite;
-  pointer-events:none;
-}
-
-/* Smooth popup entrance */
-.pop[style*="display: block"],.pop[style*="display:block"]{
-  animation:popIn .28s cubic-bezier(.22,1,.36,1) both;
-}
+/* 入场完成即静止，避免现场投影时持续闪烁干扰注意力 */
 
 /* Tactile hover states */
 .toc-row{transition:transform .2s ease,background-color .2s ease,border-color .2s ease}
@@ -942,45 +871,71 @@ body.anim-ready .cover .slide.is-visible .cover-info{opacity:1;transform:transla
 }
 
 
-/* ==================== VISUAL BUG FIXES (VERIFIED IN CHROME) ==================== */
-/* Fix Slide 04 TOC 3-column single-line alignment (no vertical wrapping, no overflow) */
+/* ==================== VISUAL BUG FIXES (AIRY SINGLE-LINE) ==================== */
+/* Slide 04 TOC: airy single-line 3-col layout, low vertical density */
 .toc-cols{
   display:grid !important;
   grid-template-columns:1fr 1fr !important;
-  gap:36px !important;
+  gap:52px !important;
   flex:1 !important;
   align-content:center !important;
-  margin-top:10px !important;
+  margin-top:8px !important;
 }
 .toc-col{display:flex;flex-direction:column;}
+.toc-col-hd{font-size:18px !important;padding-bottom:10px;margin-bottom:6px !important;}
 .toc-row{
   display:grid !important;
-  grid-template-columns:36px minmax(0,1fr) auto !important;
-  column-gap:12px !important;
+  grid-template-columns:46px minmax(0,1fr) auto !important;
+  grid-template-rows:auto !important;
+  column-gap:14px !important;
   align-items:baseline !important;
-  padding:14px 10px !important;
+  padding:18px 10px !important;
+  border-left:2px solid transparent;
+  transition:transform .18s ease,background-color .18s ease,border-color .18s ease !important;
 }
-.toc-row .n{grid-column:1;white-space:nowrap;}
-.toc-row .t{grid-column:2;font-size:18px !important;line-height:1.35 !important;}
+.toc-row:hover{
+  background:var(--color-sheet-2) !important;
+  padding-left:10px !important;
+  border-left-color:var(--color-accent) !important;
+  transform:translateX(4px) !important;
+}
+.toc-row .n{
+  font-size:20px !important;font-weight:600 !important;color:var(--color-accent) !important;
+  white-space:nowrap;
+}
+.toc-row .t{font-size:21px !important;line-height:1.3 !important;font-weight:600 !important;color:var(--color-ink) !important;white-space:nowrap;}
 .toc-row .d{
-  grid-column:3;
-  font-size:13.5px !important;
-  color:var(--color-muted) !important;
-  white-space:nowrap !important;
-  text-align:right !important;
+  font-size:15px !important;line-height:1.3 !important;
+  color:var(--color-muted) !important;text-align:right;white-space:nowrap;
+  margin-top:0 !important;
+}
+.toc-row.toc-meta .n{
+  font-family:var(--font-display) !important;font-size:13px !important;font-weight:600 !important;
+  color:var(--color-muted) !important;letter-spacing:0.04em;
+}
+.toc-row.toc-meta .t{font-size:19px !important;color:var(--color-ink-2) !important;font-weight:500 !important;}
+
+/* Inline rule number prefix inside h2 (zero extra vertical height) */
+.hno{
+  display:inline-block;
+  font:600 22px/1 var(--font-outlier);
+  font-variant-numeric:tabular-nums;
+  color:var(--color-accent);
+  border-right:2px solid var(--color-rule);
+  padding-right:14px;
+  margin-right:16px;
+  vertical-align:4px;
+  letter-spacing:0;
 }
 
 /* Fix .sc hover: clean subtle row tint instead of floating box shadow on border-bottom row */
-.sc{padding:15px 10px !important;border-radius:2px;}
+.sc{padding:16px 10px !important;border-radius:2px;}
 .sc:hover{
   transform:none !important;
   box-shadow:none !important;
   background:var(--color-sheet-2) !important;
   border-color:var(--color-rule) !important;
 }
-
-/* Ensure .btn-pop stays strictly pinned top-right */
-.btn-pop{position:absolute !important;right:var(--space-4xl) !important;top:var(--space-2xl) !important;overflow:hidden !important;}
 
 
 /* ==================== SNAPPY ZERO-BLANK ENTRANCE TUNING ==================== */
@@ -1069,12 +1024,12 @@ body.anim-ready .slide.is-visible .hit{transition-delay:.16s}
 <div class="stage-wrap"><div class="slide intro2">
     <div class="i-txt">
       <div class="i-kick">主讲介绍</div>
-      <div class="i-name">何斌<span>（中税网特聘讲师）</span></div>
+      <div class="i-name">何斌<span>（金融MBA · 中税网讲师）</span></div>
       <div class="i-creds">
         <span>高级会计师</span><span class="dot"></span>
         <span>国际注册审计师</span><span class="dot"></span>
         <span>董事会秘书资格</span><span class="dot"></span>
-        <span>金融MBA</span>
+        <span>证券基金资格</span>
       </div>
       <div class="i-track">
         <div class="i-node"><div class="co">双胞胎集团</div><div class="ro">中国500强 · 审计/投资经理</div></div>
@@ -1146,204 +1101,189 @@ body.anim-ready .slide.is-visible .hit{transition-delay:.16s}
     <h2>课程目录</h2>
     <div class="toc-cols">
       <div class="toc-col">
-        <div class="toc-col-hd">上篇 · 收入确认的 4 条核心规则</div>
-        <div class="toc-row" onclick="goSlide(4)"><span class="n">01</span><span class="t">收入确认包括哪四件事</span><span class="d">用案例讲规则</span></div>
-        <div class="toc-row" onclick="goSlide(5)"><span class="n">02</span><span class="t">规则一 · 确认时点</span><span class="d">承接五粮液：预收与跨期</span></div>
-        <div class="toc-row" onclick="goSlide(6)"><span class="n">03</span><span class="t">规则二 · 收入口径</span><span class="d">中利集团：总额与净额</span></div>
-        <div class="toc-row" onclick="goSlide(8)"><span class="n">04</span><span class="t">规则三 · 合同边界</span><span class="d">迪瑞医疗：补充协议与承诺</span></div>
-        <div class="toc-row" onclick="goSlide(10)"><span class="n">05</span><span class="t">规则四 · 确认底线</span><span class="d">紫晶存储：交付与验收依据</span></div>
+        <div class="toc-col-hd">上篇 · 收入确认 4 条规则</div>
+        <div class="toc-row toc-meta" role="button" tabindex="0" onclick="goSlide(4)"><span class="n">导览</span><span class="t">收入确认四要素</span><span class="d">总览框架</span></div>
+        <div class="toc-row" role="button" tabindex="0" onclick="goSlide(5)"><span class="n">01</span><span class="t">确认时点</span><span class="d">预收与跨期</span></div>
+        <div class="toc-row" role="button" tabindex="0" onclick="goSlide(6)"><span class="n">02</span><span class="t">收入口径</span><span class="d">中利集团</span></div>
+        <div class="toc-row" role="button" tabindex="0" onclick="goSlide(8)"><span class="n">03</span><span class="t">合同边界</span><span class="d">迪瑞医疗</span></div>
+        <div class="toc-row" role="button" tabindex="0" onclick="goSlide(10)"><span class="n">04</span><span class="t">确认底线</span><span class="d">紫晶存储</span></div>
       </div>
       <div class="toc-col">
-        <div class="toc-col-hd">下篇 · 成本确认与匹配的 3 条核心规则</div>
-        <div class="toc-row" onclick="goSlide(12)"><span class="n">06</span><span class="t">成本确认与匹配包括哪三件事</span><span class="d">归期 · 归集 · 配比</span></div>
-        <div class="toc-row" onclick="goSlide(13)"><span class="n">07</span><span class="t">规则五 · 成本跨期</span><span class="d">广农糖业：年底暂估与税会衔接</span></div>
-        <div class="toc-row" onclick="goSlide(15)"><span class="n">08</span><span class="t">规则六 · 归集分摊</span><span class="d">一项目一码与真实毛利还原</span></div>
-        <div class="toc-row" onclick="goSlide(17)"><span class="n">09</span><span class="t">规则七 · 配比结转</span><span class="d">同步结转、清挂账与亏损预警</span></div>
-        <div class="toc-row" onclick="goSlide(18)"><span class="n">10</span><span class="t">总结与交流</span><span class="d">核心规则回顾与答疑</span></div>
+        <div class="toc-col-hd">下篇 · 成本匹配 3 条规则</div>
+        <div class="toc-row toc-meta" role="button" tabindex="0" onclick="goSlide(12)"><span class="n">导览</span><span class="t">成本匹配三环节</span><span class="d">总览框架</span></div>
+        <div class="toc-row" role="button" tabindex="0" onclick="goSlide(13)"><span class="n">05</span><span class="t">成本跨期</span><span class="d">广农糖业</span></div>
+        <div class="toc-row" role="button" tabindex="0" onclick="goSlide(15)"><span class="n">06</span><span class="t">归集分摊</span><span class="d">项目真毛利</span></div>
+        <div class="toc-row" role="button" tabindex="0" onclick="goSlide(17)"><span class="n">07</span><span class="t">配比结转</span><span class="d">同步与预警</span></div>
+        <div class="toc-row toc-meta" role="button" tabindex="0" onclick="goSlide(18)"><span class="n">收口</span><span class="t">总结与交流</span><span class="d">七条速记</span></div>
       </div>
     </div>
     <div class="foot"><span>收入成本核算匹配专题培训</span><span>课程目录</span></div><div class="pageno">04 / 20</div>
   </div></div>
 
 <div class="stage-wrap"><div class="slide topic">
-    <h2>先说清楚：收入确认到底包括哪四件事？</h2>
-    <p class="sub">不背枯燥准则条文，企业每一笔收入入账，本质上都在回答这四个问题；后面每个案例对应一条规则。</p>
+    <h2>收入确认的核心四要素</h2>
     <div class="judge">
-      <div class="jc open"><div class="q">① 什么时候算？（确认时点）</div><div class="ans"><b>看控制权与终端交付，不看收款和开票。</b>货压在渠道或钱刚到账，不算收入，先挂合同负债（对应：五粮液案例）。</div></div>
-      <div class="jc open"><div class="q">② 算全额还是差价？（确认口径）</div><div class="ans"><b>看自己是主要责任人还是代理人。</b>买断自担风险记总额；只是过手拿佣金分成，只记净额（对应：中利集团案例）。</div></div>
-      <div class="jc open"><div class="q">③ 合同外承诺算不算？（合同边界）</div><div class="ans"><b>正式合同之外的补充协议、退换兜底、返利约定，全部构成交易条件</b>，直接决定能否确认及确认多少（对应：迪瑞医疗案例）。</div></div>
-      <div class="jc open"><div class="q">④ 凭什么证明干完了？（确认底线）</div><div class="ans"><b>必须有真实交付与外部有效验收单据支撑。</b>项目未完工或验收单据脱节，账面利润就会失真（对应：紫晶存储案例）。</div></div>
+      <div class="jc open"><div class="q">01 确认时点 · 什么时候算？</div><div class="ans"><b>看控制权与终端交付</b>，不看收款和开票；未交付先挂合同负债（五粮液）。</div></div>
+      <div class="jc open"><div class="q">02 收入口径 · 算全额还是差价？</div><div class="ans"><b>看主要责任人还是代理人</b>；买断担责记总额，过手分成记净额（中利集团）。</div></div>
+      <div class="jc open"><div class="q">03 合同边界 · 合同外承诺算不算？</div><div class="ans"><b>补充协议、退换兜底、返利约定均属交易条件</b>，直接影响入账（迪瑞医疗）。</div></div>
+      <div class="jc open"><div class="q">04 确认底线 · 凭什么证明干完了？</div><div class="ans"><b>必须有真实交付与外部有效验收单</b>，单据脱节利润必失真（紫晶存储）。</div></div>
     </div>
-    <div class="quote sm">收入确认四步要点：<span class="r">看交付定“时点”、看风险定“口径”、看全量协议定“边界”、看验收守“底线”</span>。</div>
+    <div class="quote sm">四步要点：<span class="r">看交付定“时点”、看风险定“口径”、看全量协议定“边界”、看验收守“底线”</span>。</div>
     <div class="foot"><span>收入成本核算匹配专题培训</span><span>上篇 · 收入确认四要素</span></div><div class="pageno">05 / 20</div>
   </div></div>
 
 <div class="stage-wrap"><div class="slide topic">
-    <h2>规则一 · 确认时点：钱到了、票开了，能不能算收入？</h2>
-    <p class="sub">承接五粮液案例：收款、开票、确认收入是三件事，只有商品或服务真正交付才算赚到。</p>
+    <h2><span class="hno">01</span>钱到了、票开了，能不能算收入？</h2>
+    <p class="sub">收款、开票、确认收入是三件事，履约交付才是确认时点。</p>
     <div class="scenes">
-      <div class="sc"><div class="w">预收货款 / 渠道压货</div><div class="a">货款先到账或货仅压在经销商手里，未实现终端控制权转移，<b>先挂合同负债，不确认收入、不结转成本</b></div></div>
-      <div class="sc"><div class="w">预收年度服务费 / 会员储值</div><div class="a">一次性收到全年或跨年款项，<b>按实际提供服务的期间或消耗进度分期确认</b>，不能收到即全额入账</div></div>
-      <div class="sc"><div class="w">跨年工程 / 项目预付款与进度款</div><div class="a">收款节点不等于完工进度，<b>按双方确认的实际履约进度分期确认</b>，多收部分留作合同负债</div></div>
-      <div class="sc"><div class="w">应客户要求“先开票、后发货”</div><div class="a">开票触发的是纳税义务，<b>不是会计收入确认时点</b>；未完成实际交付前，账面不能提前记收入</div></div>
+      <div class="sc"><div class="w">预收货款 / 渠道压货</div><div class="a">未实现终端交付，<b>先挂合同负债，不认收入、不结成本</b></div></div>
+      <div class="sc"><div class="w">年度服务费 / 会员储值</div><div class="a">一次性收款，<b>按服务期间或消耗进度分期确认</b></div></div>
+      <div class="sc"><div class="w">跨年项目预付款与进度款</div><div class="a">收款节点≠完工进度，<b>按双方确认的实际履约进度分期确认</b></div></div>
+      <div class="sc"><div class="w">应客户要求“先开票、后发货”</div><div class="a">开票只触发纳税义务，<b>未完成实际交付前不能提前记收入</b></div></div>
     </div>
-    <div class="quote sm">核心规则：款项先到账，<span class="r">履约交付完成后</span>才确认收入，同时同步结转对应成本；未交付前统一挂合同负债。</div>
-    <div class="foot"><span>收入成本核算匹配专题培训</span><span>上篇·规则一 确认时点</span></div><div class="pageno">06 / 20</div>
+    <div class="quote sm">核心规则：<span class="r">履约交付完成后</span>才确认收入并同步结转成本；未交付前统一挂合同负债。</div>
+    <div class="foot"><span>收入成本核算匹配专题培训</span><span>上篇 · 01 确认时点</span></div><div class="pageno">06 / 20</div>
   </div></div>
 
 <div class="stage-wrap"><div class="slide topic">
-    
-    <h2>只是过个手，却记成了全额收入</h2>
-    <p class="sub">冲规模的另一种办法：光伏业务先按“全额”记收入，后来自己改成只记“差价”，三份季报的营收一起缩水。</p>
-    <div class="tagline"><div><b>中利集团</b>（002309，2024 年一季报、半年报、三季报）</div><div class="meta">光伏业务由总额法调整为净额法</div></div>
+    <h2><span class="hno">02</span>只是过个手，却记成了全额收入</h2>
+    <div class="tagline"><div><b>中利集团</b>（002309，2024 年一季报、半年报、三季报重述）</div><div class="meta">光伏业务原按全额入账，后改为净额法</div></div>
     <div class="cbody"><div class="bars"><div class="brow "><div class="bl"><span>2024 一季报营收，调减</span><em>2.81 亿</em></div><div class="track"><div class="fill" style="width:42.7%"></div></div></div><div class="brow "><div class="bl"><span>2024 半年报营收，调减</span><em>5.58 亿</em></div><div class="track"><div class="fill" style="width:84.8%"></div></div></div><div class="brow red"><div class="bl"><span>2024 三季报营收，调减</span><em>6.58 亿</em></div><div class="track"><div class="fill" style="width:100%"></div></div></div></div>
       <div class="hit"><div class="l">前三季度营收累计调减</div><div class="v">−6.58 亿</div><div class="s">一季报调减 2.81 亿、半年报调减 5.58 亿<br>营收与成本同步抵减，利润不变<br>但报表营收规模大幅缩水</div></div></div>
     <div class="punch">总额改净额，利润一般不变；<span class="r">变的是营收规模与业务实质的真实还原</span>。</div>
     <p class="src">来源：中利集团前期会计差错更正公告；公开报道。</p>
-    <div class="foot"><span>收入成本核算匹配专题培训</span><span>上篇·规则二 收入口径</span></div><div class="pageno">07 / 20</div>
-    <button class="btn-pop" onclick="toggleCase('case12')">来龙去脉</button><div class="pop" id="case12"><div class="ph"><div class="pt">中利集团的来龙去脉</div><button class="px" type="button" onclick="toggleCase('case12')">关闭</button></div><div class="pl"></div><svg viewBox="0 0 1060 400" role="img" aria-label="中利集团的来龙去脉时间线"><line x1="80" y1="130" x2="980" y2="130" stroke-width="5" style="stroke:var(--color-ink)"/><line x1="450" y1="130" x2="610" y2="130" stroke-width="5" stroke-dasharray="11 9" style="stroke:var(--color-accent)"/><text x="80" y="52" text-anchor="middle" font-size="21" font-weight="600" style="fill:var(--color-ink)">背景</text><circle cx="80" cy="130" r="37" stroke-width="3.5" style="fill:var(--color-sheet);stroke:var(--color-ink)"/><text x="80" y="142" text-anchor="middle" font-size="27" font-weight="600" style="fill:var(--color-ink)">1</text><text x="80" y="212" text-anchor="middle" font-size="17.5" style="fill:var(--color-ink-2)">江苏中利集团</text><text x="80" y="240" text-anchor="middle" font-size="16" style="fill:var(--color-muted)">做光伏业务</text><text x="300" y="52" text-anchor="middle" font-size="21" font-weight="600" style="fill:var(--color-ink)">进钱</text><circle cx="300" cy="130" r="37" stroke-width="3.5" style="fill:var(--color-sheet);stroke:var(--color-ink)"/><text x="300" y="142" text-anchor="middle" font-size="27" font-weight="600" style="fill:var(--color-ink)">2</text><text x="300" y="212" text-anchor="middle" font-size="17.5" style="fill:var(--color-ink-2)">光伏业务</text><text x="300" y="240" text-anchor="middle" font-size="16" style="fill:var(--color-muted)">按全额记收入</text><text x="520" y="52" text-anchor="middle" font-size="21" font-weight="600" style="fill:var(--color-accent)">问题</text><circle cx="520" cy="130" r="37" stroke-width="4" style="fill:var(--color-sheet);stroke:var(--color-accent)"/><text x="520" y="142" text-anchor="middle" font-size="27" font-weight="600" style="fill:var(--color-accent)">3</text><text x="520" y="212" text-anchor="middle" font-size="17.5" style="fill:var(--color-ink-2)">只是“过手”</text><text x="520" y="240" text-anchor="middle" font-size="16" style="fill:var(--color-muted)">只能记差价</text><text x="740" y="52" text-anchor="middle" font-size="21" font-weight="600" style="fill:var(--color-ink)">更正</text><circle cx="740" cy="130" r="37" stroke-width="3.5" style="fill:var(--color-sheet);stroke:var(--color-ink)"/><text x="740" y="142" text-anchor="middle" font-size="27" font-weight="600" style="fill:var(--color-ink)">4</text><text x="740" y="212" text-anchor="middle" font-size="17.5" style="fill:var(--color-ink-2)">2025 年</text><text x="740" y="240" text-anchor="middle" font-size="16" style="fill:var(--color-muted)">自己改成净额法</text><text x="960" y="52" text-anchor="middle" font-size="21" font-weight="600" style="fill:var(--color-ink)">结果</text><circle cx="960" cy="130" r="35" style="fill:var(--color-accent)"/><text x="960" y="142" text-anchor="middle" font-size="27" font-weight="600" style="fill:var(--color-sheet)">5</text><text x="960" y="212" text-anchor="middle" font-size="17.5" style="fill:var(--color-ink-2)">三份季报重述</text><text x="960" y="256" text-anchor="middle" font-size="30" font-weight="600" style="fill:var(--color-accent)">−6.58 亿</text><text x="960" y="286" text-anchor="middle" font-size="16" style="fill:var(--color-muted)">前三季度营收调减</text></svg><div class="pn">过手业务按全额记账会让营收失真；<b>分清主要责任人与代理人，才能把收入口径算准</b>。</div></div>
+    <div class="foot"><span>收入成本核算匹配专题培训</span><span>上篇 · 02 收入口径</span></div><div class="pageno">07 / 20</div>
   </div></div>
 
 <div class="stage-wrap"><div class="slide topic">
-    <h2>同样卖 1,000 万、分成 150 万，账上能记多少收入？</h2>
+    <h2><span class="hno">02</span>卖 1,000 万分成 150 万，记多少？</h2>
     <div class="opts">
-      <div class="opt"><div class="k">总额法口径</div><div class="v">1,000 万</div><div class="x">买断商品或服务、自主定价、自担滞销与履约风险时适用</div></div>
-      <div class="opt opt-right"><div class="k">净额法口径 · 代理代销适用</div><div class="v">150 万</div><div class="x">仅提供代销、撮合或通道服务，按实际分成/佣金确认</div></div>
+      <div class="opt"><div class="k">总额法口径</div><div class="v">1,000 万</div><div class="x">买断商品或服务、自主定价、自担滞销与履约风险</div></div>
+      <div class="opt opt-right"><div class="k">净额法口径 · 代理代销适用</div><div class="v">150 万</div><div class="x">仅提供代销、撮合或通道服务，按分成/佣金确认</div></div>
     </div>
-    <div class="reveal show" id="ans12">判断自己是主要责任人还是代理人，只需核对三件事：<b>定价权归谁？滞销/存货风险谁承担？售后与履约主责归谁？</b>如果三项均归上游供应商，企业只是“过手方”，必须按净额 <b>150 万</b> 确认收入。<br>
-    反过来，只有真正买断、自主定价并独立承担存货与履约风险，才可按总额 <b>1,000 万</b> 确认。五粮液是收入<b>“提前算”</b>，中利是收入<b>“全额算”</b>，都会让报表口径偏离业务实质。</div>
-    <div class="foot"><span>收入成本核算匹配专题培训</span><span>上篇·规则二 实务判断</span></div><div class="pageno">08 / 20</div>
+    <div class="reveal show" id="ans12">判断主要责任人还是代理人，核对三问：<b>定价权归谁？滞销风险谁担？履约主责归谁？</b><br>
+    三项均归上游，企业只是“过手方”，必须按净额 <b>150 万</b> 入账；只有真正买断、自主定价并独立担责，才可按总额 <b>1,000 万</b> 确认。</div>
+    <div class="foot"><span>收入成本核算匹配专题培训</span><span>上篇 · 02 收入口径</span></div><div class="pageno">08 / 20</div>
   </div></div>
 
 <div class="stage-wrap"><div class="slide topic">
-    
-    <h2>合同之外，还有一份“补充协议”</h2>
-    <p class="sub">正式合同上写的是“卖断”，线下另签的补充协议里写着“可以退、可以换”。</p>
-    <div class="tagline"><div><b>迪瑞医疗</b>（创业板医疗器械，300396，2026 年 4 月追溯重述 2023 至 2024 年报）</div><div class="meta">整改第一条：管住公章，上智能印控系统</div></div>
+    <h2><span class="hno">03</span>合同之外，还有一份“补充协议”</h2>
+    <div class="tagline"><div><b>迪瑞医疗</b>（300396，2026-04-29 追溯重述 2023–2024 年报）</div><div class="meta">正式合同写“卖断”，线下补充协议写“可退可换”</div></div>
     <div class="cbody"><div class="bars"><div class="brow "><div class="bl"><span>2023 年净利润，原来报的</span><em>2.76 亿</em></div><div class="track"><div class="fill" style="width:100%"></div></div></div><div class="brow red"><div class="bl"><span>2023 年净利润，改完以后</span><em>1.59 亿</em></div><div class="track"><div class="fill" style="width:57.7%"></div></div></div><div class="brow "><div class="bl"><span>2024 年净利润，原来报的</span><em>1.42 亿</em></div><div class="track"><div class="fill" style="width:51.4%"></div></div></div><div class="brow red"><div class="bl"><span>2024 年净利润，改完以后</span><em>0.65 亿</em></div><div class="track"><div class="fill" style="width:23.6%"></div></div></div></div>
-      <div class="hit"><div class="l">两年追溯调整合计</div><div class="v">−1.93 亿</div><div class="s">2023 至 2024 两年营收调减 5.07 亿<br>两年净利润均近乎腰斩<br>合同外退换承诺直接改写报表结果</div></div></div>
+      <div class="hit"><div class="l">两年净利润累计调减</div><div class="v">−1.93 亿</div><div class="s">两年营收合计调减 5.07 亿<br>两年净利润均近乎腰斩<br>整改第一条：管住公章、上智能印控</div></div></div>
     <div class="punch">一个章盖出去，<span class="r">两年的利润打了对折</span>。</div>
     <p class="src">来源：迪瑞医疗《关于会计差错更正及追溯调整的公告》（2026-04-29）。</p>
-    <div class="foot"><span>收入成本核算匹配专题培训</span><span>上篇·规则三 合同边界</span></div><div class="pageno">09 / 20</div>
-    <button class="btn-pop" onclick="toggleCase('case7')">来龙去脉</button><div class="pop" id="case7"><div class="ph"><div class="pt">迪瑞医疗的来龙去脉</div><button class="px" type="button" onclick="toggleCase('case7')">关闭</button></div><div class="pl"></div><svg viewBox="0 0 1060 400" role="img" aria-label="迪瑞医疗的来龙去脉时间线"><line x1="80" y1="130" x2="980" y2="130" stroke-width="5" style="stroke:var(--color-ink)"/><line x1="450" y1="130" x2="610" y2="130" stroke-width="5" stroke-dasharray="11 9" style="stroke:var(--color-accent)"/><text x="80" y="52" text-anchor="middle" font-size="21" font-weight="600" style="fill:var(--color-ink)">起家</text><circle cx="80" cy="130" r="37" stroke-width="3.5" style="fill:var(--color-sheet);stroke:var(--color-ink)"/><text x="80" y="142" text-anchor="middle" font-size="27" font-weight="600" style="fill:var(--color-ink)">1</text><text x="80" y="212" text-anchor="middle" font-size="17.5" style="fill:var(--color-ink-2)">长春医疗器械</text><text x="80" y="240" text-anchor="middle" font-size="16" style="fill:var(--color-muted)">创业板上市</text><text x="300" y="52" text-anchor="middle" font-size="21" font-weight="600" style="fill:var(--color-ink)">进钱</text><circle cx="300" cy="130" r="37" stroke-width="3.5" style="fill:var(--color-sheet);stroke:var(--color-ink)"/><text x="300" y="142" text-anchor="middle" font-size="27" font-weight="600" style="fill:var(--color-ink)">2</text><text x="300" y="212" text-anchor="middle" font-size="17.5" style="fill:var(--color-ink-2)">卖给经销商</text><text x="300" y="240" text-anchor="middle" font-size="16" style="fill:var(--color-muted)">发货就算收入</text><text x="520" y="52" text-anchor="middle" font-size="21" font-weight="600" style="fill:var(--color-accent)">手法</text><circle cx="520" cy="130" r="37" stroke-width="4" style="fill:var(--color-sheet);stroke:var(--color-accent)"/><text x="520" y="142" text-anchor="middle" font-size="27" font-weight="600" style="fill:var(--color-accent)">3</text><text x="520" y="212" text-anchor="middle" font-size="17.5" style="fill:var(--color-ink-2)">线下补充协议</text><text x="520" y="240" text-anchor="middle" font-size="16" style="fill:var(--color-muted)">承诺或保证</text><text x="520" y="268" text-anchor="middle" font-size="16" style="fill:var(--color-muted)">可以退换货</text><text x="740" y="52" text-anchor="middle" font-size="21" font-weight="600" style="fill:var(--color-ink)">核查</text><circle cx="740" cy="130" r="37" stroke-width="3.5" style="fill:var(--color-sheet);stroke:var(--color-ink)"/><text x="740" y="142" text-anchor="middle" font-size="27" font-weight="600" style="fill:var(--color-ink)">4</text><text x="740" y="212" text-anchor="middle" font-size="17.5" style="fill:var(--color-ink-2)">编年报时自查</text><text x="740" y="240" text-anchor="middle" font-size="16" style="fill:var(--color-muted)">2022 至 2025 营销业务</text><text x="740" y="268" text-anchor="middle" font-size="16" style="fill:var(--color-muted)">追溯重述两年年报</text><text x="960" y="52" text-anchor="middle" font-size="21" font-weight="600" style="fill:var(--color-ink)">结果</text><circle cx="960" cy="130" r="35" style="fill:var(--color-accent)"/><text x="960" y="142" text-anchor="middle" font-size="27" font-weight="600" style="fill:var(--color-sheet)">5</text><text x="960" y="212" text-anchor="middle" font-size="17.5" style="fill:var(--color-ink-2)">两年营收调减</text><text x="960" y="256" text-anchor="middle" font-size="30" font-weight="600" style="fill:var(--color-accent)">5.07 亿</text><text x="960" y="286" text-anchor="middle" font-size="16" style="fill:var(--color-muted)">净利润调减 1.93 亿</text></svg><div class="pn">东西发出去了，但客户<b>随时能退</b>，这笔货其实还没“卖掉”。</div></div>
+    <div class="foot"><span>收入成本核算匹配专题培训</span><span>上篇 · 03 合同边界</span></div><div class="pageno">09 / 20</div>
   </div></div>
 
 <div class="stage-wrap"><div class="slide topic">
-    <h2>规则三 · 合同边界：合同之外的“补充承诺”，怎么影响入账？</h2>
-    <p class="sub">承接迪瑞医疗案例：只要白纸黑字签过、盖过章或书面承诺过，就和主合同一起决定收入怎么算。</p>
+    <h2><span class="hno">03</span>合同之外的“补充承诺”，怎么影响入账？</h2>
+    <p class="sub">签过字、盖过章或书面承诺过的条款，与主合同一起决定收入确认。</p>
     <div class="scenes">
-      <div class="sc"><div class="w">附退换货或回购条款的补充协议</div><div class="a">客户享有无条件退换权时，<b>预计退货部分不能确认收入</b>，对应商品成本也不能提前结转</div></div>
-      <div class="sc"><div class="w">价格折让、阶梯返利与保底承诺</div><div class="a">属于可变对价，<b>必须按最可能发生金额预先扣减收入</b>，不能按原合同标价全额入账</div></div>
-      <div class="sc"><div class="w">“先签验收单，不满意随时免费重做”</div><div class="a">实质上仍附带未履行的重大整改义务，<b>验收单不代表履约完成</b>，收入确认条件尚未成就</div></div>
-      <div class="sc"><div class="w">业务单独签署的“抽屉协议 / 邮件承诺”</div><div class="a">审计核查覆盖<b>全部用印记录、补充协议与往来函证</b>，业务端必须同步归档至财务端</div></div>
+      <div class="sc"><div class="w">附退换货或回购条款的补充协议</div><div class="a">客户可无条件退换，<b>预计退货部分不认收入、不结成本</b></div></div>
+      <div class="sc"><div class="w">价格折让、阶梯返利与保底承诺</div><div class="a">属于可变对价，<b>按最可能发生金额预先扣减收入</b></div></div>
+      <div class="sc"><div class="w">“先签验收单，不满意免费重做”</div><div class="a">附带未履行的重大整改义务，<b>验收单不代表履约完成</b></div></div>
+      <div class="sc"><div class="w">业务单独签的“抽屉协议 / 邮件承诺”</div><div class="a">审计核查覆盖<b>全部用印与往来函证</b>，业务端须同步归档财务</div></div>
     </div>
-    <div class="quote sm">核心规则：财务记账不能只看主合同，必须按<span class="r">“主合同 + 补充协议 + 全部书面承诺”</span>还原真实交易条件。</div>
-    <div class="foot"><span>收入成本核算匹配专题培训</span><span>上篇·规则三 合同边界</span></div><div class="pageno">10 / 20</div>
+    <div class="quote sm">核心规则：按<span class="r">“主合同 + 补充协议 + 全部书面承诺”</span>还原真实交易条件。</div>
+    <div class="foot"><span>收入成本核算匹配专题培训</span><span>上篇 · 03 合同边界</span></div><div class="pageno">10 / 20</div>
   </div></div>
 
 <div class="stage-wrap"><div class="slide topic">
-    
-    <h2>项目没做完、验收单不实，账面利润全成了“空壳”</h2>
-    <p class="sub">恒大地产因未交房提前认收入两年多计约 5,640 亿；紫晶存储则因未完工项目提前确认收入，单年利润表彻底失真。</p>
+    <h2><span class="hno">04</span>项目没做完、验收不实，利润全是“空壳”</h2>
     <div class="tagline"><div><b>紫晶存储</b>（2020 年报收入确认复盘）</div><div class="meta">项目未完工先认收入，验收单据与实际进度脱节</div></div>
     <div class="cbody"><div class="bars"><div class="brow "><div class="bl"><span>2020 年报多计营业收入（占当期 58.26%）</span><em>3.28 亿</em></div><div class="track"><div class="fill" style="width:58.26%"></div></div></div><div class="brow red"><div class="bl"><span>2020 年报多计利润总额（占当期 150.21%）</span><em>1.69 亿</em></div><div class="track"><div class="fill" style="width:100%"></div></div></div></div>
       <div class="hit"><div class="l">2020 年多计利润占比</div><div class="v">150.21%</div><div class="s">当年多计营收 3.28 亿（占 58.26%）<br>当年多计利润 1.69 亿<br>剔除提前确认部分，实际经营已亏损</div></div></div>
     <div class="punch">验收单脱离真实进度，<span class="r">账面看着盈利，真实经营已经亏空</span>。</div>
     <p class="src">来源：上市公司公开年报及前期会计差错复盘资料。</p>
-    <div class="foot"><span>收入成本核算匹配专题培训</span><span>上篇·规则四 确认底线</span></div><div class="pageno">11 / 20</div>
-    <button class="btn-pop" onclick="toggleCase('case17')">来龙去脉</button><div class="pop" id="case17"><div class="ph"><div class="pt">紫晶存储的来龙去脉</div><button class="px" type="button" onclick="toggleCase('case17')">关闭</button></div><div class="pl"></div><svg viewBox="0 0 1060 400" role="img" aria-label="紫晶存储的来龙去脉时间线"><line x1="80" y1="130" x2="980" y2="130" stroke-width="5" style="stroke:var(--color-ink)"/><line x1="450" y1="130" x2="610" y2="130" stroke-width="5" stroke-dasharray="11 9" style="stroke:var(--color-accent)"/><text x="80" y="52" text-anchor="middle" font-size="21" font-weight="600" style="fill:var(--color-ink)">起家</text><circle cx="80" cy="130" r="37" stroke-width="3.5" style="fill:var(--color-sheet);stroke:var(--color-ink)"/><text x="80" y="142" text-anchor="middle" font-size="27" font-weight="600" style="fill:var(--color-ink)">1</text><text x="80" y="212" text-anchor="middle" font-size="17.5" style="fill:var(--color-ink-2)">2010 年成立</text><text x="80" y="240" text-anchor="middle" font-size="16" style="fill:var(--color-muted)">光存储设备</text><text x="300" y="52" text-anchor="middle" font-size="21" font-weight="600" style="fill:var(--color-ink)">上市</text><circle cx="300" cy="130" r="37" stroke-width="3.5" style="fill:var(--color-sheet);stroke:var(--color-ink)"/><text x="300" y="142" text-anchor="middle" font-size="27" font-weight="600" style="fill:var(--color-ink)">2</text><text x="300" y="212" text-anchor="middle" font-size="17.5" style="fill:var(--color-ink-2)">2020 年 2 月</text><text x="300" y="240" text-anchor="middle" font-size="16" style="fill:var(--color-muted)">科创板募资 10.23 亿</text><text x="520" y="52" text-anchor="middle" font-size="21" font-weight="600" style="fill:var(--color-accent)">手法</text><circle cx="520" cy="130" r="37" stroke-width="4" style="fill:var(--color-sheet);stroke:var(--color-accent)"/><text x="520" y="142" text-anchor="middle" font-size="27" font-weight="600" style="fill:var(--color-accent)">3</text><text x="520" y="212" text-anchor="middle" font-size="17.5" style="fill:var(--color-ink-2)">验收单据不实</text><text x="520" y="240" text-anchor="middle" font-size="16" style="fill:var(--color-muted)">提前确认收入</text><text x="520" y="268" text-anchor="middle" font-size="16" style="fill:var(--color-muted)">资金体外回款</text><text x="740" y="52" text-anchor="middle" font-size="21" font-weight="600" style="fill:var(--color-ink)">核查</text><circle cx="740" cy="130" r="37" stroke-width="3.5" style="fill:var(--color-sheet);stroke:var(--color-ink)"/><text x="740" y="142" text-anchor="middle" font-size="27" font-weight="600" style="fill:var(--color-ink)">4</text><text x="740" y="212" text-anchor="middle" font-size="17.5" style="fill:var(--color-ink-2)">2021 年报</text><text x="740" y="240" text-anchor="middle" font-size="16" style="fill:var(--color-muted)">会计师“无法表示意见”</text><text x="740" y="268" text-anchor="middle" font-size="16" style="fill:var(--color-muted)">交付与回款异常</text><text x="960" y="52" text-anchor="middle" font-size="21" font-weight="600" style="fill:var(--color-ink)">结果</text><circle cx="960" cy="130" r="35" style="fill:var(--color-accent)"/><text x="960" y="142" text-anchor="middle" font-size="27" font-weight="600" style="fill:var(--color-sheet)">5</text><text x="960" y="212" text-anchor="middle" font-size="17.5" style="fill:var(--color-ink-2)">2020 年多计利润</text><text x="960" y="256" text-anchor="middle" font-size="30" font-weight="600" style="fill:var(--color-accent)">150.21%</text><text x="960" y="286" text-anchor="middle" font-size="16" style="fill:var(--color-muted)">剔除后实际已亏损</text></svg><div class="pn">没有真实交付与验收单支撑的收入，<b>撑不起真实的现金流，最终一定会反噬经营报表</b>。</div></div>
+    <div class="foot"><span>收入成本核算匹配专题培训</span><span>上篇 · 04 确认底线</span></div><div class="pageno">11 / 20</div>
   </div></div>
 
 <div class="stage-wrap"><div class="slide topic">
-    <h2>规则四 · 确认底线：跨年项目年底认收入，必须备齐哪三样依据？</h2>
-    <p class="sub">承接紫晶存储案例：年底考核临近、项目跨年执行时，能否按进度确认收入，看这三项硬依据。</p>
+    <h2><span class="hno">04</span>跨年项目年底认收入，备齐哪三样依据？</h2>
+    <p class="sub">项目跨年执行，年底按进度确认收入必须具备三项硬依据。</p>
     <div class="scenes">
-      <div class="sc"><div class="w">第一样：外部进度/验收确认单</div><div class="a">必须取得<b>甲方或第三方监理签章确认</b>的工程量单、交付单或验收单；单方估算不能作为入账依据</div></div>
-      <div class="sc"><div class="w">第二样：合同中的分段收款权条款</div><div class="a">核对合同约定：若中途解约，企业是否<b>有权就累计已完成履约部分收取款项</b>；不具备该权利则不能按时段确认</div></div>
-      <div class="sc"><div class="w">第三样：完整的书面审批与台账留痕</div><div class="a">所有收入确认判断、进度测算表与验收附件必须<b>形成完整书面底稿并走规范审批</b>，杜绝口头沟通入账</div></div>
-      <div class="sc"><div class="w">守住核算底线</div><div class="a">证据链完整、进度真实可核，既保证财务报表真实可靠，也是对<b>经办人与管理层</b>最稳妥的保护</div></div>
+      <div class="sc"><div class="w">第一样：外部进度 / 验收确认单</div><div class="a">取得<b>甲方或第三方监理签章确认</b>的工程量单、交付单或验收单；单方估算不算依据</div></div>
+      <div class="sc"><div class="w">第二样：合同分段收款权条款</div><div class="a">中途解约时是否<b>有权就累计已完成部分收款</b>；不具备该权利不能按时段确认</div></div>
+      <div class="sc"><div class="w">第三样：完整书面审批与底稿留痕</div><div class="a">收入判断、进度测算表与验收附件<b>形成书面底稿并规范审批</b>，杜绝口头入账</div></div>
+      <div class="sc"><div class="w">守住核算底线</div><div class="a">证据链完整、进度真实可核，既保报表真实，也是对<b>经办人与管理层</b>的保护</div></div>
     </div>
-    <div class="quote sm">核心规则：<span class="r">交付与验收单是真的，收入才是真的</span>；没有真实履约证据支撑的收入，经不起任何复核。</div>
-    <div class="foot"><span>收入成本核算匹配专题培训</span><span>上篇·规则四 确认底线</span></div><div class="pageno">12 / 20</div>
+    <div class="quote sm">核心规则：<span class="r">交付与验收单是真的，收入才是真的</span>；没有履约证据的收入经不起任何复核。</div>
+    <div class="foot"><span>收入成本核算匹配专题培训</span><span>上篇 · 04 确认底线</span></div><div class="pageno">12 / 20</div>
   </div></div>
 
 <div class="stage-wrap"><div class="slide topic">
-    <h2>再说清楚：成本确认与匹配包括哪三件事？</h2>
-    <p class="sub">收入算清了，如果成本晚记、混记或挂账不转，项目盈亏依然是糊涂账；下篇聚焦这三条核心规则。</p>
+    <h2>成本确认与匹配的三个环节</h2>
     <div class="act">
-      <div><div class="k"><span class="num">规则五</span>归属期不跨期</div><div class="t">今年干的活，今年必须入账</div><div class="x">不管发票到没到，只要当年业务已发生、劳务或材料已交付，年末必须按合同或结算单暂估入账，并在次年 5 月 31 日汇算清缴前完成税会衔接（对应：广农糖业案例）。</div></div>
-      <div><div class="k"><span class="num">规则六</span>归集与分摊清晰</div><div class="t">把每分钱归到具体项目上</div><div class="x">立项即配唯一项目编码，直接成本发生即直挂，共用人工、设备折旧与现场管理费按合理且年度一贯的标准分摊，算出项目真实毛利（对应：项目真毛利瀑布图）。</div></div>
-      <div><div class="k"><span class="num">规则七</span>配比与同步结转</div><div class="t">收入转多少，成本同步转多少</div><div class="x">同一项目、同一期间按相同履约进度同步结转收入与成本；完工或终止项目及时清理存货/履约成本余额，预计亏损合同当期提前计提。</div></div>
+      <div><div class="k"><span class="num">05</span>归属期不跨期</div><div class="t">今年干的活，今年入账</div><div class="x">发票未到先按合同/结算单暂估，次年 5 月 31 日汇算清缴前完成税会衔接（广农糖业）。</div></div>
+      <div><div class="k"><span class="num">06</span>归集与分摊清晰</div><div class="t">每分钱归到具体项目</div><div class="x">立项建唯一项目码，直接成本直挂，共用人工与折旧按年度一贯标准分摊。</div></div>
+      <div><div class="k"><span class="num">07</span>配比与同步结转</div><div class="t">收入转多少，成本转多少</div><div class="x">按同一履约进度同步结转；完工终止及时清账，预计亏损合同当期计提。</div></div>
     </div>
-    <p class="sub">记住一句话：<b>收入看交付，成本看发生；归期准、归集清、结转同频，项目真账才能算清。</b></p>
-    <div class="foot"><span>收入成本核算匹配专题培训</span><span>下篇 · 成本确认与匹配三要素</span></div><div class="pageno">13 / 20</div>
+    <p class="sub"><b>收入看交付，成本看发生；归期准、归集清、结转同频，项目真账才能算清。</b></p>
+    <div class="foot"><span>收入成本核算匹配专题培训</span><span>下篇 · 成本匹配三环节</span></div><div class="pageno">13 / 20</div>
   </div></div>
 
 <div class="stage-wrap"><div class="slide topic">
-    
-    <h2>成本晚来一步，利润少了七成</h2>
-    <p class="sub">下属子公司一块物流仓储业务，收入和成本记错了年份。三年的季报、半年报、年报，全部重述。</p>
-    <div class="tagline"><div><b>广农糖业</b>（地方国企，000911，2026 年 4 月 29 日公告）</div><div class="meta">2023 年末补记应付账款 4,519 万</div></div>
+    <h2><span class="hno">05</span>成本晚来一步，利润少了七成</h2>
+    <div class="tagline"><div><b>广农糖业</b>（地方国企，000911，2026-04-29 公告）</div><div class="meta">子公司物流仓储业务跨期，2023 年末补记应付 4,519 万</div></div>
     <div class="cbody"><div class="bars"><div class="brow "><div class="bl"><span>2023 年归母净利润，原来报的</span><em>2,755 万</em></div><div class="track"><div class="fill" style="width:100%"></div></div></div><div class="brow red"><div class="bl"><span>2023 年归母净利润，改完以后</span><em>739 万</em></div><div class="track"><div class="fill" style="width:26.8%"></div></div></div><div class="brow "><div class="bl"><span>2024 年归母净利润，原来报的</span><em>2,734 万</em></div><div class="track"><div class="fill" style="width:99.3%"></div></div></div><div class="brow red"><div class="bl"><span>2024 年归母净利润，改完以后</span><em>822 万</em></div><div class="track"><div class="fill" style="width:29.8%"></div></div></div></div>
       <div class="hit"><div class="l">2023 年利润调减</div><div class="v">−73%</div><div class="s">合并口径直接由盈转亏<br>（1,611 万 → −404 万）<br>涉及收入还不到当年营收的 1%</div></div></div>
     <div class="punch">金额不大，<span class="r">足够把一家国企的账从“赚”改成“亏”</span>。</div>
     <p class="src">来源：广西农投糖业集团《关于前期会计差错更正及追溯调整的公告》（2026-04-29）。</p>
-    <div class="foot"><span>收入成本核算匹配专题培训</span><span>下篇·规则五 成本跨期</span></div><div class="pageno">14 / 20</div>
-    <button class="btn-pop" onclick="toggleCase('case9')">来龙去脉</button><div class="pop" id="case9"><div class="ph"><div class="pt">广农糖业的来龙去脉</div><button class="px" type="button" onclick="toggleCase('case9')">关闭</button></div><div class="pl"></div><svg viewBox="0 0 1060 400" role="img" aria-label="广农糖业的来龙去脉时间线"><line x1="80" y1="130" x2="980" y2="130" stroke-width="5" style="stroke:var(--color-ink)"/><line x1="450" y1="130" x2="610" y2="130" stroke-width="5" stroke-dasharray="11 9" style="stroke:var(--color-accent)"/><text x="80" y="52" text-anchor="middle" font-size="21" font-weight="600" style="fill:var(--color-ink)">背景</text><circle cx="80" cy="130" r="37" stroke-width="3.5" style="fill:var(--color-sheet);stroke:var(--color-ink)"/><text x="80" y="142" text-anchor="middle" font-size="27" font-weight="600" style="fill:var(--color-ink)">1</text><text x="80" y="212" text-anchor="middle" font-size="17.5" style="fill:var(--color-ink-2)">国有控股</text><text x="80" y="240" text-anchor="middle" font-size="16" style="fill:var(--color-muted)">制糖上市公司</text><text x="300" y="52" text-anchor="middle" font-size="21" font-weight="600" style="fill:var(--color-ink)">业务</text><circle cx="300" cy="130" r="37" stroke-width="3.5" style="fill:var(--color-sheet);stroke:var(--color-ink)"/><text x="300" y="142" text-anchor="middle" font-size="27" font-weight="600" style="fill:var(--color-ink)">2</text><text x="300" y="212" text-anchor="middle" font-size="17.5" style="fill:var(--color-ink-2)">子公司做</text><text x="300" y="240" text-anchor="middle" font-size="16" style="fill:var(--color-muted)">物流仓储</text><text x="520" y="52" text-anchor="middle" font-size="21" font-weight="600" style="fill:var(--color-accent)">问题</text><circle cx="520" cy="130" r="37" stroke-width="4" style="fill:var(--color-sheet);stroke:var(--color-accent)"/><text x="520" y="142" text-anchor="middle" font-size="27" font-weight="600" style="fill:var(--color-accent)">3</text><text x="520" y="212" text-anchor="middle" font-size="17.5" style="fill:var(--color-ink-2)">收入、成本</text><text x="520" y="240" text-anchor="middle" font-size="16" style="fill:var(--color-muted)">记错了期间</text><text x="520" y="268" text-anchor="middle" font-size="16" style="fill:var(--color-muted)">该入的成本没入</text><text x="740" y="52" text-anchor="middle" font-size="21" font-weight="600" style="fill:var(--color-ink)">发现</text><circle cx="740" cy="130" r="37" stroke-width="3.5" style="fill:var(--color-sheet);stroke:var(--color-ink)"/><text x="740" y="142" text-anchor="middle" font-size="27" font-weight="600" style="fill:var(--color-ink)">4</text><text x="740" y="212" text-anchor="middle" font-size="17.5" style="fill:var(--color-ink-2)">2025 年</text><text x="740" y="240" text-anchor="middle" font-size="16" style="fill:var(--color-muted)">内部核查</text><text x="960" y="52" text-anchor="middle" font-size="21" font-weight="600" style="fill:var(--color-ink)">结果</text><circle cx="960" cy="130" r="35" style="fill:var(--color-accent)"/><text x="960" y="142" text-anchor="middle" font-size="27" font-weight="600" style="fill:var(--color-sheet)">5</text><text x="960" y="212" text-anchor="middle" font-size="17.5" style="fill:var(--color-ink-2)">2023 年合并</text><text x="960" y="256" text-anchor="middle" font-size="30" font-weight="600" style="fill:var(--color-accent)">盈 → 亏</text><text x="960" y="286" text-anchor="middle" font-size="16" style="fill:var(--color-muted)">2025 三季报亏转盈</text></svg><div class="pn">利润没有消失，只是<b>跑错了年份</b>：前面多算的，后面又补了回来。可考核、奖金、审计结论，全跟着错了。</div></div>
+    <div class="foot"><span>收入成本核算匹配专题培训</span><span>下篇 · 05 成本跨期</span></div><div class="pageno">14 / 20</div>
   </div></div>
 
 <div class="stage-wrap"><div class="slide topic">
-    <h2>规则五 · 成本跨期：年底发票没到，成本怎么暂估？税会怎么衔接？</h2>
-    <p class="sub">承接广农糖业案例：12 月最容易出现“活干完了、发票还在路上”，会计账和税务账都要衔接好。</p>
+    <h2><span class="hno">05</span>年底发票没到，成本怎么暂估？</h2>
+    <p class="sub">业务已完成、发票尚未到达，会计核算与税务申报需同步衔接。</p>
     <div class="scenes">
-      <div class="sc"><div class="w">12 月已完工的外包与劳务</div><div class="a">外包分包、外聘劳务、物料制作与运输费，<b>发票未到也要按合同或结算单先暂估入账</b></div></div>
-      <div class="sc"><div class="w">已签结算单但跨年开票的采购</div><div class="a">货已收、活已干、结算单已签，哪怕发票次年才开，<b>今年的成本必须落在今年</b></div></div>
-      <div class="sc"><div class="w">12 月水电、租赁与运维账单</div><div class="a">账单通常次年 1 月寄达，<b>按合同标准或抄表记录先行暂估</b>，避免次年集中补记</div></div>
-      <div class="sc"><div class="w">无票暂估的税会衔接红线</div><div class="a">12 月先暂估保会计账真实；次年 <b>5 月 31 日企业所得税汇算清缴前</b>未取得发票先作纳税调增，后续补票再追补扣除</div></div>
+      <div class="sc"><div class="w">12 月已完工的外包与劳务</div><div class="a">外包分包、外聘劳务、物料与运输费，<b>发票未到先按合同或结算单暂估入账</b></div></div>
+      <div class="sc"><div class="w">已签结算单但跨年开票的采购</div><div class="a">货已收、活已干、结算单已签，哪怕次年开票，<b>今年的成本必须落在今年</b></div></div>
+      <div class="sc"><div class="w">12 月水电、租赁与运维账单</div><div class="a">账单次年 1 月寄达，<b>按合同标准或抄表记录先行暂估</b>，避免次年集中补记</div></div>
+      <div class="sc"><div class="w">无票暂估的税会衔接红线</div><div class="a">12 月先暂估保会计账真实；次年 <b>5 月 31 日汇算清缴前</b>未得票先纳税调增，补票再追补扣除</div></div>
     </div>
-    <div class="quote sm">核心规则：事情是今年做的，成本就是今年的。<span class="r">会计先暂估防跨期，汇算前催票防调增</span>，账税两头都要衔接好。</div>
-    <div class="foot"><span>收入成本核算匹配专题培训</span><span>下篇·规则五 成本跨期</span></div><div class="pageno">15 / 20</div>
+    <div class="quote sm">核心规则：今年的事算今年成本。<span class="r">会计先暂估防跨期，汇算前催票防调增</span>。</div>
+    <div class="foot"><span>收入成本核算匹配专题培训</span><span>下篇 · 05 成本跨期</span></div><div class="pageno">15 / 20</div>
   </div></div>
 
 <div class="stage-wrap"><div class="slide topic">
-    <h2>多项目共用人、场、设备，成本怎么归到项目上？</h2>
-    <p class="sub">不按项目建台账，毛利就是一笔糊涂账；分摊口径不固定，审计和检查一来就站不住脚。</p>
+    <h2><span class="hno">06</span>多项目共用人、场、设备，怎么归到项目？</h2>
+    <p class="sub">不按项目建台账，毛利就是糊涂账；分摊口径不固定，审计一来就站不住脚。</p>
     <div class="act">
-      <div><div class="k"><span class="num">01</span>立项建码</div><div class="t">先定核算对象</div><div class="x">每个项目立项即配唯一编码，合同、报销、采购单全部带码走账，不进部门费用大锅饭。</div></div>
-      <div><div class="k"><span class="num">02</span>直接直挂</div><div class="t">谁花算谁头上</div><div class="x">外包分包、外聘劳务、专用物料、专属场租与运输费，凡能直接归属项目的支出，发生即直挂。</div></div>
-      <div><div class="k"><span class="num">03</span>共同分摊</div><div class="t">口径合理且一贯</div><div class="x">自有人员工资、共用设备与场地折旧、跨项目现场管理费，按工时、面积或成本占比分摊，年度内保持一贯。</div></div>
+      <div><div class="k"><span class="num">第一步</span>立项建码</div><div class="t">先定核算对象</div><div class="x">每个项目立项即配唯一编码，合同、报销、采购单全部带码走账，不进部门大锅饭。</div></div>
+      <div><div class="k"><span class="num">第二步</span>直接直挂</div><div class="t">谁花算谁头上</div><div class="x">外包分包、外聘劳务、专用物料、专属场租与运输费，凡能直接归属项目的，发生即直挂。</div></div>
+      <div><div class="k"><span class="num">第三步</span>共同分摊</div><div class="t">口径合理且一贯</div><div class="x">自有人员工资、共用设备与场地折旧、现场管理费，按工时、面积或成本占比分摊，年度一贯。</div></div>
     </div>
-    <p class="sub">把分摊标准写进制度并留存计算底稿，既能算出单个项目真实盈利，也经得起审计和国资检查。</p>
-    <div class="foot"><span>收入成本核算匹配专题培训</span><span>下篇·规则六 归集与分摊</span></div><div class="pageno">16 / 20</div>
+    <p class="sub">分摊标准写进制度、留存底稿，既算清单个项目盈利，也经得起审计和国资检查。</p>
+    <div class="foot"><span>收入成本核算匹配专题培训</span><span>下篇 · 06 归集分摊</span></div><div class="pageno">16 / 20</div>
   </div></div>
 
 <div class="stage-wrap"><div class="slide topic">
-    
-    <h2>一个“赚 20%”的总包项目，真赚了多少？<span class="tagx">示例数据</span></h2>
+    <h2><span class="hno">06</span>“赚 20%”的总包项目，真赚多少？<span class="tagx">示例数据</span></h2>
     <p class="sub">合同 1,000 万，分包 800 万，账面毛利 20%。把该算进去的都算进去：</p>
     <div class="wf"><div class="row"><div class="nm">合同收入 − 分包成本 = 账面毛利</div><div class="track"><div class="bar base" style="width:100.0%"></div></div><div class="vv base">200 万</div></div><div class="row"><div class="nm">− 自有项目人员工资</div><div class="track"><div class="bar" style="width:40.0%"></div></div><div class="vv">−80</div></div><div class="row"><div class="nm">− 差旅、现场管理</div><div class="track"><div class="bar" style="width:15.0%"></div></div><div class="vv">−30</div></div><div class="row"><div class="nm">− 维保、返工</div><div class="track"><div class="bar" style="width:20.0%"></div></div><div class="vv">−40</div></div><div class="row"><div class="nm">− 垫资 700 万一年的利息</div><div class="track"><div class="bar" style="width:14.0%"></div></div><div class="vv">−28</div></div><div class="row"><div class="nm">= 真利润</div><div class="track"><div class="bar net" style="width:11.0%"></div></div><div class="vv net">22 万</div></div></div>
     <div class="grid2">
       <div><b>20% → 2.2%</b><p>成本没归集到项目上，项目就永远“看着赚钱”，下一个项目还按这个价去投标。</p></div>
       <div><b>账上 1,000 万，手里 300 万</b><p>回款 300 万、垫资 700 万，对集团来说是“纸面富贵”。账期要在报价时就算进去。</p></div>
     </div>
-    <div class="foot"><span>收入成本核算匹配专题培训</span><span>下篇·规则六 真实毛利</span></div><div class="pageno">17 / 20</div>
+    <div class="foot"><span>收入成本核算匹配专题培训</span><span>下篇 · 06 归集分摊</span></div><div class="pageno">17 / 20</div>
   </div></div>
 
 <div class="stage-wrap"><div class="slide topic">
-    <h2>收入认了，成本怎么同步结转？亏本了怎么办？</h2>
-    <p class="sub">最怕两头错位：要么收入认了、成本还挂在存货里；要么项目已经亏了，账上还看着赚钱。</p>
+    <h2><span class="hno">07</span>收入认了，成本怎么同步结转？</h2>
+    <p class="sub">最怕两头错位：收入认了成本还挂在存货里，或者项目已亏账上还看着赚。</p>
     <div class="scenes">
       <div class="sc"><div class="w">按履约进度同步结转</div><div class="a">确认多少进度的项目收入，<b>按同一口径同步结转</b>对应比例的合同履约成本</div></div>
-      <div class="sc"><div class="w">严防成本长期挂账</div><div class="a">项目已完工或终止，挂在“合同履约成本 / 存货”里的余额<b>必须及时清理结转</b>，不能当利润蓄水池</div></div>
-      <div class="sc"><div class="w">区分成本与期间费用</div><div class="a">投标费、一般行政管理费、非正常返工浪费<b>不能资本化挂项目</b>，发生当期直接进费用</div></div>
-      <div class="sc"><div class="w">亏损合同提前预警</div><div class="a">预计总成本超合同总价（如大额返工或成本超支），<b>预期亏损当期计提</b>，不拖到结项</div></div>
+      <div class="sc"><div class="w">严防成本长期挂账</div><div class="a">项目已完工或终止，合同履约成本 / 存货余额<b>及时清理结转</b>，不留利润蓄水池</div></div>
+      <div class="sc"><div class="w">区分成本与期间费用</div><div class="a">投标费、一般行政管理费、非正常返工浪费<b>不资本化挂项目</b>，当期直接进费用</div></div>
+      <div class="sc"><div class="w">亏损合同提前预警</div><div class="a">预计总成本超合同总价时，<b>预期亏损当期计提</b>，不拖到结项</div></div>
     </div>
-    <div class="quote sm">收入与成本匹配，不只是“都记了账”，而是<span class="r">同一项目、同一期间、同一比例同步结转</span>，亏盈不藏、家底透明。</div>
-    <div class="foot"><span>收入成本核算匹配专题培训</span><span>下篇·规则七 配比与结转</span></div><div class="pageno">18 / 20</div>
+    <div class="quote sm">核心规则：<span class="r">同一项目、同一期间、同一比例同步结转</span>，亏盈不藏、家底透明。</div>
+    <div class="foot"><span>收入成本核算匹配专题培训</span><span>下篇 · 07 配比结转</span></div><div class="pageno">18 / 20</div>
   </div></div>
 
 <div class="stage-wrap"><div class="slide topic">
-    <h2>记不住准则没关系，记住这七条规则</h2>
+    <h2>收入与成本匹配 · 七条核心规则</h2>
     <div class="index-list">
       <div class="sum"><div class="co">01 收入 · 时点</div><div class="ti">货没卖到终端、服务未交付，收入不记、成本不结</div></div>
       <div class="sum"><div class="co">02 收入 · 口径</div><div class="ti">代理过手只记差价（净额），买断担责才记全额（总额）</div></div>
@@ -1422,50 +1362,33 @@ function goSlide(idx){
   if(wraps[idx])wraps[idx].scrollIntoView({behavior:'smooth',block:'center'});
 }
 
-function toggleCase(id){var el=document.getElementById(id);el.style.display=(el.style.display==='block')?'none':'block';}
-function pick(el){var box=el.parentNode;box.querySelectorAll('.opt').forEach(function(o){o.style.background='';o.style.borderColor='';});el.style.borderColor='var(--color-accent)';}
-function showAns(id){var r=document.getElementById(id);r.style.display='block';var sl=r.parentNode;sl.querySelectorAll('.opt').forEach(function(o){if(o.getAttribute('data-right'))o.classList.add('right');});}
-function flip(el){el.classList.toggle('open');}
-function calc(){
-  var g=function(i){return +document.getElementById(i).value;};
-  var inv=g('inv'),rev=g('rev'),cost=g('cost'),exp=g('exp'),y1=g('y1');
-  ['inv','rev','cost','exp','y1'].forEach(function(i){document.getElementById('v_'+i).textContent=g(i);});
-  var m=rev-cost;
-  var be=document.getElementById('o_be'),oa=document.getElementById('o_a'),ob=document.getElementById('o_b');
-  var f=function(v){v=Math.round(v);return (v>0?'+':v<0?'−':'')+Math.abs(v).toLocaleString()+' 万';};
-  if(m<=0){be.textContent='永远回不了本';}else{be.textContent=Math.ceil(inv/m)+' 场';}
-  oa.textContent=f(y1*m-inv); ob.textContent=f(y1*(m-inv/exp));
-  oa.style.color=(y1*m-inv)<0?'var(--color-accent)':'var(--color-ink)'; ob.style.color=(y1*(m-inv/exp))<0?'var(--color-accent)':'var(--color-ink)';
-}
-if(document.getElementById("inv"))calc();
-
 </script>
 <div id="tocMask" onclick="toggleToc(false)"></div>
 <aside id="tocDrawer" aria-label="课程目录">
   <div class="toc-hd"><b>课程目录（共 20 页）</b><button class="toc-close" type="button" onclick="toggleToc(false)">关闭</button></div>
   <div class="toc-body">
-    <div class="toc-grp">开场</div>
+    <div class="toc-sec">开场</div>
     <button class="toc-item" type="button" onclick="goSlide(0)"><span class="tn">01</span><span>封面：收入成本核算匹配</span></button>
     <button class="toc-item" type="button" onclick="goSlide(1)"><span class="tn">02</span><span>主讲介绍：何斌</span></button>
     <button class="toc-item" type="button" onclick="goSlide(2)"><span class="tn">03</span><span>开篇案例：五粮液调减 303 亿</span></button>
     <button class="toc-item" type="button" onclick="goSlide(3)"><span class="tn">04</span><span>课程目录</span></button>
-    <div class="toc-grp">上篇 · 收入确认的 4 条核心规则</div>
-    <button class="toc-item" type="button" onclick="goSlide(4)"><span class="tn">05</span><span>收入确认包括哪四件事</span></button>
-    <button class="toc-item" type="button" onclick="goSlide(5)"><span class="tn">06</span><span>规则一·时点：预收款与跨期交付</span></button>
-    <button class="toc-item" type="button" onclick="goSlide(6)"><span class="tn">07</span><span>规则二·口径：中利集团总额改净额</span></button>
-    <button class="toc-item" type="button" onclick="goSlide(7)"><span class="tn">08</span><span>规则二·实务：总额与净额三问判断</span></button>
-    <button class="toc-item" type="button" onclick="goSlide(8)"><span class="tn">09</span><span>规则三·边界：迪瑞医疗补充协议</span></button>
-    <button class="toc-item" type="button" onclick="goSlide(9)"><span class="tn">10</span><span>规则三·实务：合同外承诺怎么入账</span></button>
-    <button class="toc-item" type="button" onclick="goSlide(10)"><span class="tn">11</span><span>规则四·底线：紫晶存储验收单脱节</span></button>
-    <button class="toc-item" type="button" onclick="goSlide(11)"><span class="tn">12</span><span>规则四·实务：跨年项目确认三依据</span></button>
-    <div class="toc-grp">下篇 · 成本确认与匹配的 3 条核心规则</div>
-    <button class="toc-item" type="button" onclick="goSlide(12)"><span class="tn">13</span><span>成本确认与匹配三件事</span></button>
-    <button class="toc-item" type="button" onclick="goSlide(13)"><span class="tn">14</span><span>规则五·跨期：广农糖业利润少七成</span></button>
-    <button class="toc-item" type="button" onclick="goSlide(14)"><span class="tn">15</span><span>规则五·实务：年底暂估与税会衔接</span></button>
-    <button class="toc-item" type="button" onclick="goSlide(15)"><span class="tn">16</span><span>规则六·归集：一项目一码三步法</span></button>
-    <button class="toc-item" type="button" onclick="goSlide(16)"><span class="tn">17</span><span>规则六·真账：总包项目真实毛利</span></button>
-    <button class="toc-item" type="button" onclick="goSlide(17)"><span class="tn">18</span><span>规则七·配比：同步结转与亏损预警</span></button>
-    <div class="toc-grp">总结与交流</div>
+    <div class="toc-sec">上篇 · 收入确认 4 条规则</div>
+    <button class="toc-item" type="button" onclick="goSlide(4)"><span class="tn">05</span><span>收入确认的核心四要素</span></button>
+    <button class="toc-item" type="button" onclick="goSlide(5)"><span class="tn">06</span><span>01 确认时点：预收与跨期</span></button>
+    <button class="toc-item" type="button" onclick="goSlide(6)"><span class="tn">07</span><span>02 收入口径：中利集团</span></button>
+    <button class="toc-item" type="button" onclick="goSlide(7)"><span class="tn">08</span><span>02 收入口径：总额与净额判断</span></button>
+    <button class="toc-item" type="button" onclick="goSlide(8)"><span class="tn">09</span><span>03 合同边界：迪瑞医疗</span></button>
+    <button class="toc-item" type="button" onclick="goSlide(9)"><span class="tn">10</span><span>03 合同边界：补充承诺入账</span></button>
+    <button class="toc-item" type="button" onclick="goSlide(10)"><span class="tn">11</span><span>04 确认底线：紫晶存储</span></button>
+    <button class="toc-item" type="button" onclick="goSlide(11)"><span class="tn">12</span><span>04 确认底线：跨年确认三依据</span></button>
+    <div class="toc-sec">下篇 · 成本匹配 3 条规则</div>
+    <button class="toc-item" type="button" onclick="goSlide(12)"><span class="tn">13</span><span>成本确认与匹配的三个环节</span></button>
+    <button class="toc-item" type="button" onclick="goSlide(13)"><span class="tn">14</span><span>05 成本跨期：广农糖业</span></button>
+    <button class="toc-item" type="button" onclick="goSlide(14)"><span class="tn">15</span><span>05 成本跨期：暂估与税会衔接</span></button>
+    <button class="toc-item" type="button" onclick="goSlide(15)"><span class="tn">16</span><span>06 归集分摊：立项建码三步法</span></button>
+    <button class="toc-item" type="button" onclick="goSlide(16)"><span class="tn">17</span><span>06 归集分摊：总包真实毛利</span></button>
+    <button class="toc-item" type="button" onclick="goSlide(17)"><span class="tn">18</span><span>07 配比结转：同步与亏损预警</span></button>
+    <div class="toc-sec">总结与交流</div>
     <button class="toc-item" type="button" onclick="goSlide(18)"><span class="tn">19</span><span>七条核心规则总结</span></button>
     <button class="toc-item" type="button" onclick="goSlide(19)"><span class="tn">20</span><span>结语与现场交流</span></button>
   </div>
@@ -1476,8 +1399,8 @@ if(document.getElementById("inv"))calc();
 <div id="qwEditBar"><span class="msg">编辑模式：点文字直接改</span><button class="save" type="button" onclick="qwSave()">保存</button><button class="quit" type="button" onclick="qwQuit()">退出</button></div>
 <script>
 /* ===== 编辑模式 ===== */
-var QW_SEL=['.slide .kick','.slide h1','.slide h2','.slide p','.lead','.tagline>div','.brow .bl span','.brow .bl em','.hit .l','.hit .v','.hit .s','.punch','.sc .w','.sc .a','.quote','.story>div','.sum>div','.act .k','.act .t','.act .x','.opt .v','.opt .x','.reveal','.jc .q','.jc .ans','.wf .nm','.wf .vv','.grid2 b','.pop .pt','.pop .pn','.end .big','.i-name','.i-creds','.i-node .co','.i-node .ro','.i-stat .n','.i-stat .d','.i-bio','.foot span','.cover-meta dd','.end .credit'].join(',');
-var QW_FILE='20261127_文演集团_收入与成本核算_案例版课件_Hallmark版.html';
+var QW_SEL=['.slide .kick','.slide h1','.slide h2','.slide p','.lead','.tagline>div','.brow .bl span','.brow .bl em','.hit .l','.hit .v','.hit .s','.punch','.sc .w','.sc .a','.quote','.sum>div','.act .k','.act .t','.act .x','.opt .v','.opt .x','.reveal','.jc .q','.jc .ans','.wf .nm','.wf .vv','.grid2 b','.end .big','.i-name','.i-creds','.i-node .co','.i-node .ro','.i-stat .n','.i-stat .d','.i-bio','.foot span','.cover-meta dd','.end .credit'].join(',');
+var QW_FILE='20261126_文演集团_收入与成本核算_案例版课件.html';
 var QW_PUBLIC=/(^|\.)aicfo\.site$/i;
 var qwHandle=null;
 if(!QW_PUBLIC.test(location.hostname))document.documentElement.classList.add('qw-owner');
@@ -1570,7 +1493,7 @@ if(location.hash==='#edit')qwEnter();
 document.addEventListener('keydown',function(e){
   if(document.body.classList.contains('editing'))return;
   var t=e.target;
-  if((e.key==='Enter'||e.key===' ')&&t.matches&&t.matches('.opt,.jc')){e.preventDefault();t.click();return;}
+  if((e.key==='Enter'||e.key===' ')&&t.matches&&t.matches('.toc-row')){e.preventDefault();t.click();return;}
   if(t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'||t.isContentEditable))return;
   var k=e.key;
   if(k==='Escape'){toggleToc(false);return;}
