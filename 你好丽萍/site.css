@@ -868,6 +868,11 @@ img { max-width: 100%; }
   border: 1px solid rgba(158, 107, 82, 0.14);
 }
 
+/* four-image groups: two per row, so photos and tall screenshots stay even */
+.photo-gallery--grid:has(> .photo-gallery__item:nth-child(4):last-child) .photo-gallery__item {
+  flex: 0 0 calc((100% - 16px) / 2);
+}
+
 .entry > *:last-child {
   margin-bottom: 34px;
 }
