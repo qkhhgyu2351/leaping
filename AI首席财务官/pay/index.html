@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AI 首席财务官国际付款说明：海外客户通过 PayPal 付款至本站收款邮箱，款项由贝宝中国结汇人民币结算。">
+  <title>国际付款说明｜AI 首席财务官</title>
+  <meta name="theme-color" content="#F8FAFC">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&amp;family=Noto+Sans+SC:wght@400;500;600;700&amp;family=Noto+Serif+SC:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+  <style>
+    :root {
+      --bg-page:        #F8FAFC;
+      --bg-surface:     #FFFFFF;
+      --ink:            #0B1728;
+      --ink-body:       #334155;
+      --ink-muted:      #64748B;
+      --teal:           #007A61;
+      --teal-light:     #E6F5F2;
+      --border:         #E2E8F0;
+      --mono:  "IBM Plex Mono", "SF Mono", monospace;
+      --sans:  "Noto Sans SC", -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+      --serif: "Noto Serif SC", "Songti SC", Georgia, serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg-page);
+      color: var(--ink-body);
+      font-family: var(--sans);
+      font-size: 15px;
+      line-height: 1.8;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    .top {
+      height: 74px;
+      background: rgba(255,255,255,0.96);
+      border-bottom: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 clamp(20px, 4vw, 48px);
+    }
+    .brand { display: flex; align-items: baseline; gap: 3px; }
+    .brand .brand-ai { font-family: var(--mono); font-size: 19px; font-weight: 800; color: var(--teal); letter-spacing: 0.06em; }
+    .brand .brand-name { font-family: var(--serif); font-size: 18px; font-weight: 700; color: var(--ink); letter-spacing: 0.06em; }
+    .back { font-size: 13.5px; font-weight: 600; color: var(--ink); border: 1.5px solid rgba(0,135,108,0.35); padding: 7px 15px; border-radius: 20px; }
+    .back:hover { color: var(--teal); border-color: var(--teal); background: var(--teal-light); }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 72px clamp(20px, 4vw, 40px) 40px; }
+    .kicker { font-family: var(--mono); font-size: 12.5px; letter-spacing: 0.22em; color: var(--teal); font-weight: 600; margin-bottom: 18px; }
+    h1 { font-family: var(--serif); font-size: clamp(30px, 4.6vw, 42px); font-weight: 700; color: var(--ink); line-height: 1.35; letter-spacing: 0.02em; }
+    .lead { margin-top: 22px; font-size: 16.5px; color: var(--ink-body); max-width: 40em; }
+    .rule { border: 0; border-top: 1px solid var(--border); margin: 52px 0; }
+    .sec-label { font-family: var(--mono); font-size: 12px; letter-spacing: 0.22em; color: var(--ink-muted); font-weight: 600; margin-bottom: 14px; }
+    .account-email { font-family: var(--mono); font-size: clamp(19px, 3.4vw, 27px); font-weight: 600; color: var(--ink); letter-spacing: 0.01em; word-break: break-all; }
+    .account-note { margin-top: 10px; font-size: 14px; color: var(--ink-muted); }
+    .copy-btn { font-size: 12px; color: var(--teal); border: 1px solid var(--teal); border-radius: 12px; padding: 6px 12px; margin-left: 10px; cursor: pointer; background: #fff; font-family: var(--sans); vertical-align: middle; }
+    .steps { list-style: none; counter-reset: step; }
+    .steps li { counter-increment: step; display: flex; gap: 22px; padding: 22px 0; border-top: 1px solid var(--border); }
+    .steps li:first-child { border-top: 0; padding-top: 6px; }
+    .steps .num { font-family: var(--mono); font-size: 15px; font-weight: 700; color: var(--teal); line-height: 1.9; min-width: 34px; }
+    .steps .num::before { content: "0" counter(step); }
+    .steps h3 { font-size: 16.5px; font-weight: 700; color: var(--ink); margin-bottom: 4px; }
+    .steps p { font-size: 14.5px; color: var(--ink-body); max-width: 42em; }
+    .notes p { font-size: 14.5px; margin-bottom: 10px; max-width: 44em; }
+    .contact-line { font-size: 15px; }
+    .contact-line span { color: var(--ink-muted); }
+    .contact-line strong { color: var(--ink); font-weight: 600; }
+    .contact-line .mono { font-family: var(--mono); }
+    footer { border-top: 1px solid var(--border); margin-top: 72px; padding: 36px 20px 44px; text-align: center; }
+    footer p { color: var(--ink-muted); font-size: 13.5px; }
+    footer .f-title { color: var(--ink-body); font-size: 14px; margin-bottom: 8px; }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="../"><span class="brand-ai">AI</span><span class="brand-name">首席财务官</span></a>
+    <a class="back" href="../">← 返回首页</a>
+  </header>
+
+  <main class="wrap">
+    <div class="kicker">INTERNATIONAL PAYMENT</div>
+    <h1>海外客户付款说明</h1>
+    <p class="lead">本站提供财务咨询与培训服务。海外客户无需人民币账户，可通过 PayPal 直接付款：款项以美元付至本站收款邮箱，由贝宝中国（PayPal 中国）结汇为人民币，结算至我方境内银行账户。</p>
+
+    <hr class="rule">
+
+    <div class="sec-label">收款账户 · PAYPAL ACCOUNT</div>
+    <div class="account-email">qkhhgyu2351@gmail.com<button class="copy-btn" onclick="navigator.clipboard.writeText('qkhhgyu2351@gmail.com');var b=this;b.textContent='✅ 已复制';setTimeout(function(){b.textContent='一键复制'},2000);">一键复制</button></div>
+    <p class="account-note">付款时请在 PayPal 中输入以上邮箱作为收款人。付款前请先与我方确认服务内容与金额，不要直接汇款。</p>
+
+    <hr class="rule">
+
+    <div class="sec-label">付款步骤 · HOW IT WORKS</div>
+    <ol class="steps">
+      <li>
+        <div class="num"></div>
+        <div>
+          <h3>先联系，确认服务与金额</h3>
+          <p>通过本页下方电话、微信或邮箱联系，确认咨询或培训的具体内容、金额与币种，达成一致后再付款。</p>
+        </div>
+      </li>
+      <li>
+        <div class="num"></div>
+        <div>
+          <h3>用 PayPal 付款至收款邮箱</h3>
+          <p>登录您的 PayPal 账户，选择「发送付款」，收款人填写上方邮箱，按确认金额以美元付款。</p>
+        </div>
+      </li>
+      <li>
+        <div class="num"></div>
+        <div>
+          <h3>结汇到账，服务开始</h3>
+          <p>款项由贝宝中国按当日汇率结汇为人民币，结算至我方境内银行账户；我方确认到账后，按约定开始提供服务。</p>
+        </div>
+      </li>
+    </ol>
+
+    <hr class="rule">
+
+    <div class="sec-label">说明 · NOTES</div>
+    <div class="notes">
+      <p>本站为服务展示页面，不设在线商城与自动下单结算，所有付款均在双方确认服务内容后人工进行。</p>
+      <p>PayPal 交易手续费与结汇规则以 PayPal 及贝宝中国届时公布的标准为准；如金额较大，建议付款前先做一笔小额测试。</p>
+    </div>
+
+    <hr class="rule">
+
+    <div class="sec-label">联系 · CONTACT</div>
+    <p class="contact-line"><span>电话：</span><strong>13667083743</strong>　<span>微信：</span><strong class="mono">593090320</strong>　<span>邮箱：</span><strong class="mono">qkhhgyu2351@gmail.com</strong></p>
+  </main>
+
+  <footer>
+    <p class="f-title">AI 首席财务官 · 帮企业看清问题、算清账</p>
+    <p>© 2026 有二财经 / AI 首席财务官 · All Rights Reserved.</p>
+  </footer>
+</body></html>
